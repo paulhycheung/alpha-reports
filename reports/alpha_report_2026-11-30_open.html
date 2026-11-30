@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Alpha Report 2026-11-30 – Open Edition</title>
+<style>
+:root{--bg:#f5f6f8;--fg:#1c2330;--card:#fff;--line:#d5d9e0;--th:#e8ebf0;--muted:#555;--dn:#b3261e;--up:#1b7a3d;--tag:#1c2330;--tagfg:#fff;--amber:#8a5a00}
+@media (prefers-color-scheme:dark){:root{--bg:#14171c;--fg:#e4e7ec;--card:#1d2128;--line:#343a44;--th:#262b33;--muted:#a7adb7;--dn:#ff8a80;--up:#7fd99a;--tag:#e4e7ec;--tagfg:#14171c;--amber:#f2c46b}}
+body{font-family:Segoe UI,Arial,sans-serif;background:var(--bg);color:var(--fg);margin:0;padding:24px 16px;line-height:1.5}
+.w{max-width:960px;margin:0 auto}
+h1{margin:0 0 4px}h2{border-bottom:2px solid var(--fg);padding-bottom:4px;margin-top:32px}h3{margin:20px 0 6px;font-size:16px}
+.tag{display:inline-block;background:var(--tag);color:var(--tagfg);padding:2px 10px;border-radius:12px;font-size:13px}
+.tbl{overflow-x:auto}
+table{border-collapse:collapse;width:100%;background:var(--card);font-size:14px}
+th,td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top}th{background:var(--th)}
+td.n{white-space:nowrap}
+tr.sec td{background:var(--th);font-weight:600}
+.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px 16px;margin:12px 0}
+.dn{color:var(--dn);font-weight:600}.up{color:var(--up);font-weight:600}.am{color:var(--amber);font-weight:600}
+.note{font-size:13px;color:var(--muted)}
+.banner{background:var(--card);border:2px solid var(--amber);border-radius:8px;padding:10px 14px;margin:14px 0}
+.conf{display:inline-block;border:1px solid var(--line);border-radius:10px;padding:0 8px;font-size:12px}
+ul.src{font-size:13px;color:var(--muted);word-break:break-all}
+.disc{margin-top:32px;font-size:12px;color:var(--muted);border-top:1px solid var(--line);padding-top:10px}
+</style>
+</head>
+<body><div class="w">
+<h1>Alpha Research Brief</h1>
+<div><span class="tag">Open Edition</span> &nbsp; Monday, November 30, 2026 (month-end, Cyber Monday) &middot; S&amp;P 500 <span class="up">7,322.69 (+0.35%)</span> &middot; Nasdaq Comp. <span class="up">24,325.19 (+0.81%)</span> &middot; Dow <span class="up">50,811.16 (+0.07%)</span> &middot; Russell 2000 <span class="dn">2,741.05 (&minus;0.34%)</span> &middot; 10-yr <span class="dn">4.976% (+4 bp)</span> &middot; VIX 23.30 <span class="note">(Yahoo Finance, ~11:02 AM ET)</span></div>
+
+<div class="banner"><b class="am">The opening gap held for chips but faded for the broad market.</b> At 9:35 AM ET the S&amp;P 500 was up 0.6%, the Nasdaq up 0.9% and the Dow up 154 points (+0.3%) (AP). By about 10:15 the S&amp;P had slipped to +0.2% and the Dow to +70 points (AP). By 11:02 the Dow was nearly flat (+0.07%) and the Russell 2000 was negative (Yahoo). The Nasdaq held up best (+0.8%) because <b>memory and custom-silicon names extended their pre-market gains</b>: Micron +6.7&ndash;7.1%, Broadcom +4.6%, Marvell ~+6.9%. Nvidia stayed about 1% lower. Separately, <b>software sold off</b> (CRM, NOW, WDAY, ADBE, TEAM, INTU) after a Monday blog post by Anthropic's CEO. The 10-year yield rising toward 4.98% and a Dec 9 rate hike fully priced in are the main limits on the rally. Overall tone: <b>narrow, chip-led strength with weaker breadth underneath.</b></div>
+
+<p class="note">Data was captured between ~9:35 and ~11:02 AM ET from AP, Yahoo Finance and other outlets cited below. Moves are versus Friday's (Nov 27) close unless noted, and differ by timestamp, so ranges are shown where sources disagree. Yahoo's most-active screener returned cached data from early November ("data delayed") and was <b>not used</b>. <b>WRDS signals were not used:</b> <code>alpha_wrds_signals.csv</code> is dated 2026-09-17 (74 days old, outside the 14-day window), so this brief relies on public research only. <b>Disclosure:</b> this brief is written by Claude, an Anthropic model. Anthropic (ANT) and the software sell-off tied to its CEO's remarks are reported factually. ANT is not discussed as a candidate.</p>
+
+<h2>1. Pre-Market vs. Open</h2>
+<div class="tbl"><table>
+<tr><th>Name flagged pre-market</th><th>Pre-market</th><th>Early session</th><th>Read</th></tr>
+<tr><td>MU (Micron)</td><td class="n up">+4.0% to +4.1%</td><td class="n up">+6.7% (9:35) &rarr; +7.1% (~10:15)</td><td><b class="up">Held and extended</b></td></tr>
+<tr><td>AVGO (Broadcom)</td><td class="n up">+1.8%+</td><td class="n up">+4.6%</td><td><b class="up">Held and extended</b></td></tr>
+<tr><td>TSLA (Tesla)</td><td class="n up">+1.6% to +2.5% (~$406&ndash;410)</td><td class="n up">~$413 (~+3% vs. ~$400 close)</td><td><b class="up">Held, slightly extended</b></td></tr>
+<tr><td>NVDA (Nvidia)</td><td class="n dn">&minus;0.9% to &minus;1.3%</td><td class="n dn">&minus;1%</td><td><b class="dn">Held lower</b>; still lagging the group</td></tr>
+<tr><td>AMD</td><td class="n up">+1.8% to +2.1%</td><td class="n">n/q</td><td>No opening quote found</td></tr>
+<tr><td>MCHP (Microchip)</td><td class="n up">+2.4%</td><td class="n">n/q</td><td>No opening quote found</td></tr>
+<tr><td>ASML / TSM</td><td class="n up">ASML +3&ndash;4.6% (Europe); TSM &gt;+3% pre-mkt</td><td class="n">n/q</td><td>No opening quote found</td></tr>
+<tr><td>Broad indexes</td><td class="n up">S&amp;P fut. +0.35&ndash;0.65%</td><td class="n up">+0.6% (9:35) &rarr; +0.2&ndash;0.35%</td><td><b class="am">Partly faded</b>; Dow nearly flat, small caps red</td></tr>
+</table></div>
+
+<h2>2. Opening Movers</h2>
+<p class="note">★ = fixed watchlist. Opening-volume figures were not available from a reliable live source, so volume notes are qualitative.</p>
+<div class="tbl"><table>
+<tr><th>Ticker</th><th>Move (early session)</th><th>Volume / catalyst note</th></tr>
+<tr class="sec"><td colspan="3">Gainers</td></tr>
+<tr><td>SMMT</td><td class="n up">~+60% open; +67&ndash;69%; &gt;80% intraday high</td><td>HARMONi-3: ivonescimab plus chemo beat Keytruda-based therapy on progression-free survival in squamous NSCLC. Best session in more than 2.5 years (Yahoo, Stocktwits, StockAnalysis).</td></tr>
+<tr><td>★ MU</td><td class="n up">+6.7% to +7.1%</td><td>Leading the Nasdaq. Memory names (SNDK, STX, WDC) also higher (AP).</td></tr>
+<tr><td>MRVL</td><td class="n up">~+6.9%</td><td>~+3.6% pre-market. Fiscal Q3 report due Tue Dec 1 (consensus revenue $3.15B, EPS $1.10) (Yahoo quote strip, Stocktwits/Kalkine).</td></tr>
+<tr><td>★ AVGO</td><td class="n up">+4.6%</td><td>Morgan Stanley's Wilson named AVGO and GOOGL as AI names to add (Bloomberg via Yahoo).</td></tr>
+<tr><td>★ TSLA</td><td class="n up">~+3% (~$413)</td><td>Reported SpaceX all-stock merger talks; CLSA upgraded with a $520 PT (Benzinga).</td></tr>
+<tr><td>★ AMZN</td><td class="n up">+1.4%</td><td>Cyber Monday; online spending could set a record (AP).</td></tr>
+<tr><td>ANT</td><td class="n up">+7% to +8.8%</td><td>Listed for completeness only (see disclosure) (AP).</td></tr>
+<tr><td>Energy</td><td class="n up">higher</td><td>Brent +1.6% to $92.28 after OPEC+ gave no 2027 production plan (AP).</td></tr>
+<tr class="sec"><td colspan="3">Losers / laggards</td></tr>
+<tr><td>WDAY</td><td class="n dn">&minus;4.9%</td><td>Software sell-off after the Anthropic CEO blog post (HuggingNews, Yahoo).</td></tr>
+<tr><td>DOCU / HUBS</td><td class="n dn">&minus;3.6% each</td><td>Same theme (HuggingNews).</td></tr>
+<tr><td>ADBE / NOW</td><td class="n dn">&minus;3.3% / &minus;2.9%</td><td>Same theme (HuggingNews).</td></tr>
+<tr><td>★ CRM</td><td class="n dn">&minus;1.3% to &minus;1.9%</td><td>$195.63 at 11:02 ET. Reports earnings this week (Yahoo).</td></tr>
+<tr><td>★ NVDA</td><td class="n dn">&minus;1%</td><td>GTC DC opens without a Huang keynote; congressional questioning Tue/Thu (AP, Digitimes).</td></tr>
+<tr><td>WMT</td><td class="n dn">&minus;1.6%</td><td>Retail mixed on Cyber Monday; Macy's +1.1% (AP).</td></tr>
+<tr><td>LOGI</td><td class="n dn">lower (n/q)</td><td>Analyst downgrade (CNBC headline). The size of the move could not be confirmed.</td></tr>
+<tr><td>Russell 2000</td><td class="n dn">&minus;0.34%</td><td>Small caps reversed lower as yields rose (Yahoo).</td></tr>
+</table></div>
+
+<h2>3. Opening Alpha Candidates</h2>
+<p class="note">Framed as "worth investigating further." These are not recommendations to buy or sell.</p>
+
+<div class="card">
+<h3>MU &mdash; Micron Technology <span class="up">+6.7% to +7.1% (vs. +4% pre-market)</span> <span class="conf">Confidence: Medium</span></h3>
+<p><b>Thesis:</b> This morning's key test was whether memory would hold its gap while NVDA lagged. It did more than hold: MU added roughly 3 points on top of the pre-market gain and is leading the Nasdaq. That points to buyers rotating within AI toward names with tight supply, not just month-end beta. This move looks more likely than most to have <b>legs into midday</b>. A pullback that holds above the pre-market level (~$673) would support that read.</p>
+<p><b>Evidence:</b> AP lists MU at +6.7% at 9:35 and +7.1% at ~10:15, so the move strengthened after the open. Peers SNDK, STX and WDC are also higher (Seeking Alpha/AP). Dated catalysts are ahead: the $35.2B buyback becomes effective Dec 9 and earnings are Dec 17 (pre-market brief). This follows +7.6% on Friday.</p>
+<p><b>Risks / what could flip it:</b> MU is up about 15% in two sessions, which leaves it exposed to profit-taking. BNP Paribas Exane's Neutral downgrade warned DRAM/NAND supply could approach balance by mid-2027. A 10-year yield moving above 5% would weigh on high-beta tech.</p>
+</div>
+
+<div class="card">
+<h3>MRVL (with AVGO) &mdash; Marvell / Broadcom <span class="up">MRVL ~+6.9%; AVGO +4.6%</span> <span class="conf">Confidence: Low&ndash;Medium</span></h3>
+<p><b>Thesis:</b> Custom silicon and networking are seeing the strongest follow-through of the session. MRVL roughly doubled its pre-market gain the day before its fiscal Q3 report. That looks like <b>pre-earnings positioning</b> after a deep drawdown (about &minus;37% over the past month per Kalkine), so the move may have legs into the print but carries binary risk around it. AVGO's +4.6% has a separate supporting factor: Morgan Stanley's Michael Wilson told clients to buy now and named Broadcom and Alphabet specifically.</p>
+<p><b>Evidence:</b> MRVL +6.87% on Yahoo's live quote strip (~10:45 ET), from ~+3.6% pre-market (Stocktwits). Consensus for the Dec 1 report is revenue of $3.15B (+52%) and EPS of $1.10 (+45%) (Kalkine). AVGO +4.6% (AP). Wilson: "We believe the next leg of the bull market is beginning" (Bloomberg via Yahoo).</p>
+<p><b>Risks:</b> A big run-up before earnings raises the bar, and a merely in-line quarter could reverse the move. Neither name has company-specific news today, so these are positioning moves, not fundamental ones.</p>
+</div>
+
+<div class="card">
+<h3>SMMT &mdash; Summit Therapeutics <span class="up">~+60% open; +67&ndash;69% early</span> <span class="conf">Confidence: Medium</span></h3>
+<p><b>Thesis:</b> This is the largest company-specific opening move found. A head-to-head win over Keytruda in a global Phase 3 is a meaningful re-rating event, and the stock had lost about 28% in November after an FDA rejection in a different subgroup. The first-hour question is whether the gap <b>holds as a new trading range or retraces part of the move</b>. Reports put the intraday high above 80% and the early gain at 67&ndash;69%, which suggests some selling into the strength already.</p>
+<p><b>Evidence:</b> In HARMONi-3 (603 squamous NSCLC patients), ivonescimab plus chemo significantly reduced the risk of progression or death versus Keytruda-based therapy, with median PFS about four months longer. Overall survival is immature but showed a "favorable trend" in an early analysis (Reuters via Yahoo; StockAnalysis; Stocktwits).</p>
+<p><b>Risks:</b> The FDA weighs overall survival most heavily, and OS is not yet final. The data covers only the squamous subgroup. The FDA's recent rejection in another subset shows regulatory risk is real. Biotech gaps of this size often attract an equity raise.</p>
+</div>
+
+<div class="card">
+<h3>CRM / NOW / WDAY &mdash; Enterprise software <span class="dn">CRM &minus;1.3% to &minus;1.9%; WDAY &minus;4.9%; NOW &minus;2.9%</span> <span class="conf">Confidence: Low&ndash;Medium</span></h3>
+<p><span class="note">Conflict-of-interest note: the catalyst is a statement by the CEO of Anthropic, the company that built Claude, which writes this brief. Reported factually; weigh accordingly.</span></p>
+<p><b>Thesis:</b> This is a new, headline-driven move that appeared after the pre-market check. Dario Amodei wrote Monday that Anthropic is "working to replace as many third-party dependencies as we can with internally built software." That renewed fears that AI lets customers build software in-house instead of buying subscriptions. CRM is on the watchlist and reports this week, so its guidance will be the first hard data point on whether the fear is showing up in demand. Headline-only sell-offs <b>often partly fade</b> without fundamental follow-through, but this theme has driven repeated software sell-offs this year.</p>
+<p><b>Evidence:</b> Yahoo live blog (Ines Ferr&eacute;) names CRM, NOW, ADBE, TEAM, WDAY and INTU as decliners. CRM was at $195.63 (&minus;1.30%) at 11:02 ET. HuggingNews reports WDAY &minus;4.9%, DOCU and HUBS &minus;3.6%, ADBE &minus;3.3%, NOW &minus;2.9% and CRM &minus;1.9%. Separately, CRM has a pending $47.50/share takeover of Braze (pre-market brief).</p>
+<p><b>Risks:</b> One company's in-house build plans say little about broad enterprise demand, which argues for a fade. But CRM's guidance this week could confirm the worry if seat growth slows. Rising rates also weigh on long-duration software valuations.</p>
+</div>
+
+<div class="card">
+<h3>TSLA &mdash; Tesla <span class="up">~+3% (~$413) vs. +1.6&ndash;2.5% pre-market</span> <span class="conf">Confidence: Medium</span></h3>
+<p><b>Thesis:</b> The merger-driven gap <b>held and edged higher</b> after the open, so there was no sell-the-news fade in the first hour. The TSLA&ndash;SPCX spread (TSLA up, SpaceX down ~0.5% to ~$132.90) remains the live read on the deal premium the market expects. A further widening would mean traders are pricing a richer exchange ratio for Tesla holders.</p>
+<p><b>Evidence:</b> Benzinga had TSLA at $413.00 versus a ~$400 Friday close. The WSJ reports an all-stock deal under negotiation, with the ratio and premium unresolved. Advisers expect Tesla holders to require a premium of about 20% or more. CLSA upgraded to Outperform with a $520 PT (Benzinga, TipRanks).</p>
+<p><b>Risks:</b> Nothing is signed, and regulatory review, China exposure and a shareholder vote all lie ahead. TSLA is up about 8% since Thursday on reports alone. Any "talks stalled" headline could reverse the move quickly.</p>
+</div>
+
+<div class="card">
+<h3>NVDA &mdash; Nvidia <span class="dn">&minus;1% (unchanged from pre-market)</span> <span class="conf">Confidence: Low&ndash;Medium</span></h3>
+<p><b>Thesis:</b> NVDA is still the clear laggard while MU, AVGO and MRVL rally, which extends the gap that opened pre-market. That points to <b>company-specific risk ahead of the hearings</b>, not weak AI demand. One new detail since the pre-market check: Huang is reportedly not giving the GTC DC opening keynote (Digitimes), which removes a possible positive catalyst today.</p>
+<p><b>Evidence:</b> &minus;1% early (AP). Benzinga notes a "death cross" after the slide from ~$243 in October to ~$150. House interviews are Tuesday (closed-door) and a Senate Banking hearing is Thursday (public) (Motley Fool, Tickeron).</p>
+<p><b>Risks:</b> The setup cuts both ways. Testimony that goes better than feared could set off a catch-up rally toward peers, while damaging leaks from the closed-door sessions would deepen the discount.</p>
+</div>
+
+<h2>4. Sources</h2>
+<ul class="src">
+<li>https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-crypto-141605527.html (index levels as of 11:02 ET; software sell-off; Morgan Stanley/Wilson)</li>
+<li>https://www.post-gazette.com/business/personal-finance/stock-market-today-november-30-2026-YMHUFZWPLBYIFXPWILGVIQ7TV4/ (AP, Stan Choe, 9:41 AM ET)</li>
+<li>Search-result summaries (not fetched in full): https://aroundprague.cz/en/news/us/stock-market-today-dow-up-about-105-points-nasdaq-gains-0-55-as-ai-rebound; https://www.bnnbloomberg.ca/markets/dow-jones/2026/11/30/world-stocks-advance-following-last-weeks-recovery-on-wall-street/ (AP ~10:15 update); https://seekingalpha.com/news/4536565-biggest-stock-movers-monday-crypto-stocks-and-more</li>
+<li>https://huggingnews.com/us-markets/anthropic-in-housing-push-triggers-slide-in-workday-and-salesforce-share-3039d945 (search summary)</li>
+<li>https://finance.yahoo.com/markets/stocks/article/summit-therapeutics-stock-soars-on-lung-cancer-drug-trial-results-150545687.html; https://stockanalysis.com/news/summit-lung-cancer-drug-beats-keytruda-trial/; https://stocktwits.com/news-articles/markets/equity/smmt-stock-heads-for-best-session-in-over-2-5-years-summit-s-lung-cancer-drug-combo-outperforms-keytruda-based-treatment/cNR4K8jR9Fz (search summaries)</li>
+<li>https://www.benzinga.com/markets/tech/26/11/63694184/what-is-going-on-with-tesla-stock-on-monday; https://www.tipranks.com/news/why-spacex-stock-falls-today-as-tesla-climbs-and-which-wall-street-prefers-amid-merger-talk (search summaries)</li>
+<li>https://kalkine.com/news/technology/marvell-technology-nasdaqmrvl-jumped-as-ai-chip-strength-returned-days-before-earnings; https://stocktwits.com/news-articles/markets/equity/nasdaq-futures-rise-as-tech-stocks-extend-gains-nvda-skhy-mrvl-sndk-in-focus/cNR4aSiR9FL (search summaries)</li>
+<li>https://www.digitimes.com/news/a20261130VL210/nvidia-gtc-ceo-jensen-huang-chips.html; https://www.benzinga.com/news/26/11/63690164/nvidia-stock-forms-death-cross-ahead-of-gtc-jensen-huang-testimony; https://www.fool.com/investing/2026/11/30/nvidia-stock-congress-and-gtc-collide-this-week/ (search summaries)</li>
+<li>Continuity: alpha_report_2026-11-30_premarket.html (this folder)</li>
+<li>Could not be retrieved or not used: cnbc.com stocks-moving-the-most live page (client error); benzinga.com CLSA/Tesla article (client error); finance.yahoo.com/markets/stocks/most-active (returned stale early-November cached data, excluded).</li>
+</ul>
+
+<div class="disc">This report is generated automatically for informational and research purposes only. It is not personalized investment advice, and nothing here should be interpreted as a recommendation to buy or sell any security. Do your own due diligence and consult a licensed financial advisor before making investment decisions.</div>
+</div></body></html>
