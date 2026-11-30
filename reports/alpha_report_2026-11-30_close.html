@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Alpha Report 2026-11-30 – Close Edition</title>
+<style>
+:root{--bg:#f5f6f8;--fg:#1c2330;--card:#fff;--line:#d5d9e0;--th:#e8ebf0;--muted:#555;--dn:#b3261e;--up:#1b7a3d;--tag:#1c2330;--tagfg:#fff;--amber:#8a5a00}
+@media (prefers-color-scheme:dark){:root{--bg:#14171c;--fg:#e4e7ec;--card:#1d2128;--line:#343a44;--th:#262b33;--muted:#a7adb7;--dn:#ff8a80;--up:#7fd99a;--tag:#e4e7ec;--tagfg:#14171c;--amber:#f2c46b}}
+body{font-family:Segoe UI,Arial,sans-serif;background:var(--bg);color:var(--fg);margin:0;padding:24px 16px;line-height:1.5}
+.w{max-width:960px;margin:0 auto}
+h1{margin:0 0 4px}h2{border-bottom:2px solid var(--fg);padding-bottom:4px;margin-top:32px}h3{margin:20px 0 6px;font-size:16px}
+.tag{display:inline-block;background:var(--tag);color:var(--tagfg);padding:2px 10px;border-radius:12px;font-size:13px}
+.tbl{overflow-x:auto}
+table{border-collapse:collapse;width:100%;background:var(--card);font-size:14px}
+th,td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top}th{background:var(--th)}
+td.n{white-space:nowrap}
+tr.sec td{background:var(--th);font-weight:600}
+.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px 16px;margin:12px 0}
+.dn{color:var(--dn);font-weight:600}.up{color:var(--up);font-weight:600}.am{color:var(--amber);font-weight:600}
+.note{font-size:13px;color:var(--muted)}
+.banner{background:var(--card);border:2px solid var(--amber);border-radius:8px;padding:10px 14px;margin:14px 0}
+.conf{display:inline-block;border:1px solid var(--line);border-radius:10px;padding:0 8px;font-size:12px}
+ul.src{font-size:13px;color:var(--muted);word-break:break-all}
+.disc{margin-top:32px;font-size:12px;color:var(--muted);border-top:1px solid var(--line);padding-top:10px}
+</style>
+</head>
+<body><div class="w">
+<h1>Alpha Research Brief</h1>
+<div><span class="tag">Close Edition</span> &nbsp; Monday, November 30, 2026 (month-end, Cyber Monday) &middot; S&amp;P 500 <span class="up">+0.7% (7,344.73)</span> &middot; Nasdaq Comp. <span class="up">+1.5% (24,479.21)</span> &middot; Dow <span class="up">+0.1% (50,823.73)</span> &middot; VIX <span class="up">~22.1 (&minus;7%, 3:35 PM)</span> <span class="note">(closing index levels from Kiplinger's 4:09 PM ET closing report; VIX from the Yahoo quote strip at 3:35 PM ET)</span></div>
+
+<div class="banner"><b class="am">Tech-led rally held into the bell. The Dow faded late, and November still closed down.</b> Stocks opened higher and stayed there. The Nasdaq finished +1.5% and the S&amp;P +0.7%, roughly where the afternoon brief left them (+1.3% / +0.6% at 2:59 PM). The Dow slipped from about +0.37% at 3:35 PM to +0.1% at the close. Leadership was the same all day: cybersecurity (NET +11.8%, PANW +10.1%), memory and storage (WDC ~+10.7%, STX ~+9.9% at 3:01 PM), and AI mega-caps, led by a late surge in <b>Alphabet (+7.4%)</b>, along with AVGO (+3.8%) and a green close for NVDA (+1.4%). Software stayed red (CRM about &minus;1.1%). Small caps were roughly flat. Even after a 5.6% gain last week, <b>November closed lower</b>: Kiplinger has the Dow &minus;1.8%, the S&amp;P &minus;3.1% and the Nasdaq &minus;3.8% (other sources differ slightly). The Nasdaq 100 (QQQ) is still about 13% below its Oct 6 record. Tone: a constructive month-end, with the rally becoming broader inside tech. The week's real tests are ahead: Huang's House sessions tomorrow, MRVL/OKTA/CRM earnings, and Friday's jobs report before the Dec 8&ndash;9 FOMC.</div>
+
+<p class="note">Generated automatically. The task fires at about 3:20 PM ET, but by the time research finished, closing reports were available, so index levels and several stock moves are final closes (Kiplinger). Where only late-session prints were found (StockTitan at 3:01 PM ET, Yahoo at 3:35 PM ET), this is labeled. Moves are versus Friday's (Nov 27) close. <b>Data conflicts:</b> (1) Yahoo's 3:35 PM strip had NVDA at only +0.07% ($150.59), while Kiplinger reports a +1.4% close, which implies a strong final 25 minutes. Treat the exact figure with caution. (2) The afternoon brief cited the 10-yr yield near 4.97&ndash;4.98% (+3 to 4 bp), but Yahoo's 3:35 PM strip showed 4.923% (&minus;1.3 bp). Yields may have reversed in the afternoon. <b>WRDS signals were not used:</b> <code>alpha_wrds_signals.csv</code> has an as_of_date of 2026-09-17 (74 days old, outside the ~14-day window), so this brief uses public research only.<br><b>Disclosure:</b> this brief is written by Claude, an Anthropic model. Anthropic (ANT, +15.9% today) figures in several of today's catalysts: the CEO's blog post behind the software sell-off and the delayed-pretraining announcement. Rubrik's new Code Guardian product is also built on Anthropic's Claude. These are reported factually, and ANT is not discussed as a candidate.</p>
+
+<h2>1. Day in Review vs. Earlier Calls</h2>
+<div class="tbl"><table>
+<tr><th>Name / theme</th><th>Pre-market</th><th>Open</th><th>Midday (~1 PM)</th><th>Afternoon (~2&ndash;3 PM)</th><th>Close / late print</th><th>Verdict</th></tr>
+<tr><td>STX / WDC (storage)</td><td>Complex up</td><td>STX up to +12%; WDC ~+9%</td><td>+7.4% / +7.2%</td><td>~+10.5% / ~+10%</td><td class="up">STX +9.9%, WDC +10.7% (3:01 PM)</td><td><b>Played out</b>. Held about +10% through the final hour</td></tr>
+<tr><td>MU (Micron)</td><td>+4.0%</td><td>+6.7&ndash;7.1%</td><td>&gt;+6%</td><td>n/q</td><td class="up">"Higher" (no exact late print). SKHY ADR +8.2%</td><td>Played out (exact close unconfirmed)</td></tr>
+<tr><td>AVGO (Broadcom)</td><td>+1.8%</td><td>+4.5&ndash;4.85%</td><td>+3.6%</td><td>n/q</td><td class="up">+3.8% close</td><td><b>Played out</b>. Small fade from the open, held into the close</td></tr>
+<tr><td>PANW / NET / CRWD (cyber)</td><td>&mdash;</td><td>PANW +3.3%</td><td>PANW +10&ndash;11%; NET +9&ndash;10%; CRWD ~+7.8%</td><td>PANW +11.4%; NET ~+11%</td><td class="up">PANW +10.1%, NET +11.8% close</td><td><b>Accelerated, then held</b>. The rumor-driven rally did not unwind into the close</td></tr>
+<tr><td>NVDA</td><td>&minus;0.9% to &minus;1.3%</td><td>~&minus;1.1% (&minus;2.5% at 9:05)</td><td>+0.33%</td><td>Green</td><td class="up">+1.4% close (Kiplinger)</td><td><b>Reversed</b>, from down about 2.5% pre-open to finishing up</td></tr>
+<tr><td>TSLA</td><td>+1.6&ndash;2.5%</td><td>~+3&ndash;3.4%</td><td>Held</td><td>n/q</td><td class="up">+3.4% (3:01 PM)</td><td><b>Played out</b>. Steady all day</td></tr>
+<tr><td>CRM / software</td><td>&mdash;</td><td>CRM &minus;1.3%; WDAY &minus;4.9%</td><td>&minus;1.16%</td><td>Still red</td><td class="dn">CRM &minus;1.11% ($196.00, 3:34 PM)</td><td>Stayed red, without getting worse</td></tr>
+<tr><td>MCHP (spin-off)</td><td>+2.4%</td><td>&mdash;</td><td>&mdash;</td><td>n/q</td><td class="up">+2.65% (3:01 PM)</td><td>Played out modestly</td></tr>
+<tr><td>Broad indexes</td><td>S&amp;P fut. +0.35&ndash;0.65%</td><td>S&amp;P +0.5%</td><td>S&amp;P +0.84%; Nasdaq +1.48%</td><td>S&amp;P +0.6%; Nasdaq +1.3%</td><td class="up">S&amp;P +0.7%; Nasdaq +1.5%; Dow +0.1%</td><td>Firm into the close. Only the Dow faded</td></tr>
+</table></div>
+
+<h2>2. Today's Final Movers</h2>
+<p class="note">&#9733; = fixed watchlist. "Close" means a reported closing move. Otherwise the time of the last print found is given. No reliable full-session volume screener could be retrieved, so volume notes are qualitative.</p>
+<div class="tbl"><table>
+<tr><th>Ticker</th><th>Day move</th><th>Volume / catalyst note</th></tr>
+<tr class="sec"><td colspan="3">Gainers</td></tr>
+<tr><td>SLGL (Sol-Gel)</td><td class="up n">+244% (3:01 PM)</td><td>Phase 3 SGT-610 (Gorlin syndrome) met its primary endpoint. Micro-cap, so volume is many times normal.</td></tr>
+<tr><td>SMMT (Summit)</td><td class="up n">+87.5% (3:01 PM)</td><td>Ivonescimab + chemo cut progression/death risk 30% vs. pembrolizumab + chemo in squamous NSCLC. Very heavy volume (11.75M shares in the opening minutes vs. 6.61M 3-month average).</td></tr>
+<tr><td>LIND</td><td class="up n">+25% (3:01 PM)</td><td>$41/share cash takeout by Advance. Trades just under the deal price.</td></tr>
+<tr><td>NET</td><td class="up n">+11.8% (close)</td><td>RSA-encryption speculation (unproven).</td></tr>
+<tr><td>WDC / STX</td><td class="up n">+10.7% / +9.9% (3:01 PM)</td><td>Memory and storage rebound. Morgan Stanley upgraded STX to Overweight. Heavy volume early (SNDK 22M shares in opening minutes).</td></tr>
+<tr><td>PANW</td><td class="up n">+10.1% (close)</td><td>Same cyber theme. Morgan Stanley's Marshall calls it a top pick.</td></tr>
+<tr><td>&#9733; GOOGL</td><td class="up n">+7.4% (close)</td><td>Best day since July (FourWeekMBA). Added to Morgan Stanley's Fresh Money Buy List.</td></tr>
+<tr><td>CRWD</td><td class="up n">~+7.8% (1:04 PM)</td><td>Cyber rally. Still recovering from a &minus;9% reaction to the Nov 23 $43.9B Zscaler deal.</td></tr>
+<tr><td>MRVL</td><td class="up n">~+6.9% (~3 PM)</td><td>Running up into Tuesday's earnings.</td></tr>
+<tr><td>GEV</td><td class="up n">+5.6% (close)</td><td>Morgan Stanley Fresh Money Buy List.</td></tr>
+<tr><td>&#9733; AVGO</td><td class="up n">+3.8% (close)</td><td>Morgan Stanley top chip pick over NVDA (PT $505).</td></tr>
+<tr><td>&#9733; TSLA</td><td class="up n">+3.4% (3:01 PM)</td><td>WSJ/CNBC: nearing an all-stock SpaceX merger. CLSA upgraded to Outperform.</td></tr>
+<tr><td>MCHP</td><td class="up n">+2.65% (3:01 PM)</td><td>Data-center unit spin-off ("PMC Solutions"). Raised December-quarter guidance to the upper half of its range.</td></tr>
+<tr><td>&#9733; NVDA</td><td class="up n">+1.4% (close)</td><td>Expanded export-compliance program ahead of the congressional appearances (see data conflict note).</td></tr>
+<tr><td>ANT</td><td class="up n">+15.9% (close)</td><td>Listed for completeness only (see disclosure).</td></tr>
+<tr class="sec"><td colspan="3">Losers / laggards</td></tr>
+<tr><td>QSPC (Quantum Space)</td><td class="dn n">&minus;22.5% (2:58 PM)</td><td>First update as a public company: lower 9-month revenue, $40.2M loss.</td></tr>
+<tr><td>DBVT</td><td class="dn n">&minus;15.6% (3:01 PM)</td><td>FDA accepted the Viaskin Peanut filing, but the decision date is Sep 29, 2027.</td></tr>
+<tr><td>BBWI / DKS</td><td class="dn n">~&minus;6% to &minus;8% (intraday)</td><td>Consumer and retail weakness on Cyber Monday.</td></tr>
+<tr><td>KNTK</td><td class="dn n">&minus;5.5% (3:01 PM)</td><td>Targa cash-and-stock takeout valued at $56. Shares fell on deal-spread and terms.</td></tr>
+<tr><td>&#9733; CRM (and NOW, WDAY, ADBE, TEAM, INTU)</td><td class="dn n">CRM &minus;1.1% (3:34 PM)</td><td>AI-substitution worries after the Anthropic CEO's blog post. CRM reports Wednesday.</td></tr>
+<tr><td>RBRK (after hours)</td><td class="dn n">~&minus;9% AH (single source)</td><td>Q3 FY27 beat on revenue ($462M) and non-GAAP EPS. Shares fell after hours per Finexus, but that report has internal inconsistencies (see candidates).</td></tr>
+</table></div>
+
+<h2>3. Alpha Candidates / What to Watch Tomorrow</h2>
+<p class="note">Framed as "worth investigating further." These are not recommendations to buy or sell.</p>
+
+<div class="card"><h3>GOOGL &mdash; Alphabet</h3>
+<p><span class="up">+7.4% at the close</span>. It was about +3% in the morning and +6.4% at 2:09 PM ET, so the move kept building into the bell &nbsp;<span class="conf">Confidence: Medium&ndash;Low</span></p>
+<p><b>Thesis:</b> This was the biggest new development of the session that the earlier editions did not flag as a lead name. A mega-cap adding 7% in a day, with strength into the close, suggests institutional rotation rather than retail momentum. The clearest catalyst is Morgan Stanley's Michael Wilson ("Don't hesitate, it's go time") adding GOOGL to the firm's Fresh Money Buy List of high-quality cyclicals and AI-capex beneficiaries, alongside AVGO and GEV. Tomorrow's question is follow-through, versus a pullback after a rally driven by month-end positioning.</p>
+<p><b>Evidence:</b> Kiplinger's closing report has GOOGL at +7.4%. FourWeekMBA has it at $292.60 (+6.41%) at 19:09 UTC, its best day since July and still 27% below its May 13 high of $402.62. It also says the catalyst "is not established." Jefferies separately reiterated Buy, citing Gemini momentum.</p>
+<p><b>Risks:</b> No company-specific news was confirmed, so month-end rebalancing may have inflated the move. Higher rate expectations (the market prices a Dec 9 hike) weigh on long-duration names. A bad outcome from the Nvidia hearings could hit AI mega-caps together.</p></div>
+
+<div class="card"><h3>PANW / NET / CRWD &mdash; Cybersecurity rally (plus OKTA and RBRK as tests)</h3>
+<p><span class="up">NET +11.8%, PANW +10.1% at the close</span>; CRWD ~+7.8% at midday &nbsp;<span class="conf">Confidence: Low</span></p>
+<p><b>Thesis:</b> The rally that the midday and afternoon briefs said needed to hold did hold, closing near the session highs. It still rests on unproven RSA-2048 speculation, so the next two days provide hard data: <b>Rubrik's after-hours reaction tonight</b> and <b>OKTA's earnings Tuesday</b>. If fundamentals in data and identity security disappoint while the sector trades on a narrative, the gap between the two becomes the story.</p>
+<p><b>Evidence:</b> Kiplinger closing figures. Morgan Stanley's Meta Marshall reiterated PANW as a top pick, citing a surge in vulnerabilities and legacy-equipment patching. Rubrik (Finexus, 4:13 PM ET): revenue $462M (+32% y/y) vs. ~$430M consensus, subscription ARR $1.78B, non-GAAP EPS $0.27, and FY revenue guidance raised to $1.732&ndash;1.734B. Yet shares were reported down ~9% after hours. <i>Caveat:</i> that article compares GAAP EPS with a non-GAAP consensus and uses Friday's $116.87 close as its reference even though RBRK rose about 5% today (Finexus earlier had it at $118.48). Treat the after-hours figure as unconfirmed. Options had priced an 11.3% move (Unusual Whales). OKTA's guidance calls for $813&ndash;817M revenue and EPS of $0.92&ndash;0.94.</p>
+<p><b>Risks:</b> A credible debunk of the RSA rumor could unwind two-day gains quickly. CRWD also carries deal-arbitrage pressure from the pending Zscaler acquisition (1.135 CRWD shares per ZS share).</p></div>
+
+<div class="card"><h3>STX / WDC / MU &mdash; Memory and storage</h3>
+<p><span class="up">WDC +10.7%, STX +9.9% at 3:01 PM ET</span>. MU and SNDK higher, with no exact close found &nbsp;<span class="conf">Confidence: Medium</span></p>
+<p><b>Thesis:</b> This was the most consistent call of the day, pointing the same way in every edition from pre-market to close. It is the second straight day of gains for the group, after chips' worst week since 2001. The open question for tomorrow is whether it was month-end "markdown shopping" (Yahoo) or the start of a lasting rebound. Asia's open (SK hynix, Samsung) is the first read overnight.</p>
+<p><b>Evidence:</b> StockTitan's late-session data and the Yahoo/Blikre report on memory leadership. Morgan Stanley upgraded STX to Overweight with a higher price target. DRAM pricing is tight (DDR4 benchmark at a record $28), and Micron says more than 75% of its 2027 output is committed. MU buyback timing: Dec 9; earnings: Dec 17.</p>
+<p><b>Risks:</b> NAND is the weak spot. MLC NAND contract prices fell 8% in November, and TrendForce sees Q1 2027 NAND prices down as much as 5%. That is a bigger headwind for WDC/SNDK than for DRAM-heavy MU. After two days of roughly 15&ndash;20% gains, a fade is possible on any risk-off headline.</p></div>
+
+<div class="card"><h3>NVDA &mdash; Nvidia (Huang testimony week)</h3>
+<p><span class="up">+1.4% at the close</span> (Kiplinger), after about &minus;2.5% at 9:05 AM ET &nbsp;<span class="conf">Confidence: Low&ndash;Medium</span></p>
+<p><b>Thesis:</b> The intraday reversal completed, and NVDA closed green on the day Morgan Stanley dropped it as top pick. The binary event starts <b>tomorrow (Tue Dec 1)</b>, when Huang appears in closed-door sessions before three House committees, with general counsel Tim Teter and Commerce officials also questioned. That is followed by a <b>public Senate Banking hearing Thursday (Dec 3)</b> with Commerce Secretary Lutnick. FXTM's Otunuga calls it a "serious stress test" for the rally.</p>
+<p><b>Evidence:</b> Nvidia's 9:00 AM release created a chief compliance officer role reporting to the CEO and board, and requires non-US cloud providers to use a chip-location verification tool. The stock is still down more than 25% for November.</p>
+<p><b>Risks:</b> The size of today's close is uncertain (Yahoo showed +0.07% at 3:35 PM). Closed-door sessions produce leaks rather than transcripts, and headlines could move the stock overnight. New export rules could follow (WSJ).</p></div>
+
+<div class="card"><h3>MRVL (with AVGO read-across) &mdash; Marvell earnings Tuesday</h3>
+<p><span class="up">MRVL ~+6.9% (~3 PM)</span>, <span class="up">AVGO +3.8% close</span> &nbsp;<span class="conf">Confidence: Medium&ndash;Low</span></p>
+<p><b>Thesis:</b> Marvell rallied hard into its <b>Tuesday Dec 1</b> report, which kicks off the week's earnings. Its custom-silicon and data-center commentary is the first read on AI-infrastructure orders after the November drawdown, with direct read-across to AVGO, now Morgan Stanley's top chip pick. A run-up of roughly 7% the day before earnings raises the bar.</p>
+<p><b>Evidence:</b> Yahoo quote strip (MRVL +6.87%). Yahoo's week-ahead calendar lists MRVL, OKTA, NTAP, CPRT and MDB on Tuesday. Kiplinger has AVGO at +3.8%.</p>
+<p><b>Risks:</b> Report timing was not confirmed (it is usually after the close). A guidance miss would likely hit the whole custom-ASIC group and today's AI-hardware rally.</p></div>
+
+<div class="card"><h3>CRM &mdash; Salesforce (software under AI-substitution pressure)</h3>
+<p><span class="dn">~&minus;1.1% ($196.00 at 3:34 PM)</span> &nbsp;<span class="conf">Confidence: Low</span></p>
+<p><b>Thesis:</b> A contrarian watch into <b>Wednesday's earnings</b>. Software stayed red all day while the rest of tech rallied, and the selling came from a blog post, not fundamentals. CRM's renewal and AI-agent (Agentforce) commentary will help separate "build instead of buy" fears from what customers are actually doing. SNOW also reports Wednesday.</p>
+<p><b>Evidence:</b> Yahoo: CRM, NOW, ADBE, TEAM, WDAY and INTU all declined. About $12B in combined market value was lost (Coinotag). Wells Fargo cut its PT to $215. CRM fell more than 9% on Nov 17 on a similar AI headline.</p>
+<p><b>Risks:</b> Further statements from AI labs or large enterprises could extend the de-rating. See the disclosure: the author is an Anthropic model.</p></div>
+
+<div class="card"><h3>TSLA &mdash; Tesla (SpaceX merger reports)</h3>
+<p><span class="up">+3.4% (3:01 PM)</span> &nbsp;<span class="conf">Confidence: Low</span></p>
+<p><b>Thesis:</b> Steady gains all day on WSJ reporting that Tesla and SpaceX are nearing an all-stock merger, possibly completed in late 2026 or early 2027. <b>Tesla's annual shareholder meeting is Thursday Dec 3</b>, a natural venue for an announcement or for denials. CLSA upgraded to Outperform (PT $520), citing rising merger odds.</p>
+<p><b>Evidence:</b> StockTitan (citing CNBC/WSJ). No release or SEC filing had confirmed a deal as of 3:00 PM ET. Bloomberg (Nov 12) reported talks moved to price and control, with Tesla's China operations a key hurdle.</p>
+<p><b>Risks:</b> Exchange-ratio terms could disappoint TSLA holders. Talks could slip into 2027 or collapse.</p></div>
+
+<h2>4. Tomorrow's Calendar (and the rest of the week)</h2>
+<div class="tbl"><table>
+<tr><th>When (ET)</th><th>Event</th><th>Why it matters</th></tr>
+<tr class="sec"><td colspan="3">Tonight (Mon Nov 30, after the close)</td></tr>
+<tr><td>After close / 5:00 PM call</td><td>Rubrik (RBRK) Q3 FY27 results</td><td>First data-security print during the cyber rally. Reported ~&minus;9% after hours (unconfirmed).</td></tr>
+<tr><td>Overnight</td><td>Asia open (SK hynix, Samsung)</td><td>Follow-through test for the memory trade.</td></tr>
+<tr class="sec"><td colspan="3">Tuesday Dec 1</td></tr>
+<tr><td>9:45 / 10:00 AM</td><td>S&amp;P Global manufacturing PMI (final, prior 54.5); <b>ISM Manufacturing</b> Nov (54.9 expected, 55.5 prior; prices paid prior 75.2); <b>JOLTS</b> Oct (7.331M expected, 7.523M prior)</td><td>Hot readings would support the ~96% priced odds of a Dec 9 hike. Today's Chicago PMI beat (57.4 vs 55.0).</td></tr>
+<tr><td>During the day</td><td>Jensen Huang: closed-door sessions with three House committees</td><td>Headline risk for NVDA and AI semis.</td></tr>
+<tr><td>Tuesday (timing unconfirmed, usually after close)</td><td>Earnings: <b>MRVL</b>, <b>OKTA</b>, NTAP, MDB, CPRT</td><td>AI custom silicon (MRVL) and identity security (OKTA) test today's two leading themes.</td></tr>
+<tr class="sec"><td colspan="3">Later this week</td></tr>
+<tr><td>Wed Dec 2</td><td>ADP Nov (prior +86K); earnings: <b>CRM</b>, SNOW, M, FIVE, BMO</td><td>Software and AI-substitution test.</td></tr>
+<tr><td>Thu Dec 3</td><td>Huang and Lutnick at the Senate Banking hearing (public); ISM Services (54.7 expected); Challenger cuts; jobless claims; <b>Tesla annual meeting</b>; earnings: KR, DG, ULTA, DOCU, VEEV</td><td>NVDA binary event; TSLA/SpaceX venue.</td></tr>
+<tr><td>Fri Dec 4, 8:30 AM</td><td><b>November jobs report</b> (NFP +93K expected, unemployment 4.1%, AHE +0.3% m/m); UMich sentiment prelim</td><td>Last major data before the FOMC.</td></tr>
+<tr><td>Sun Dec 6</td><td>NYSE/Nasdaq begin near-23-hour trading (overnight session from 9 PM ET). Fidelity is not participating yet.</td><td>Market-structure change; possible overnight volatility.</td></tr>
+<tr><td>Dec 8&ndash;9</td><td>FOMC. Officials are in their blackout period; markets price ~96% odds of a 25 bp <i>hike</i> (FXStreet, cited in the afternoon brief).</td><td>Morgan Stanley argues the Fed hikes less than priced.</td></tr>
+</table></div>
+<p class="note">No Fed-speaker events were found for tomorrow, consistent with the pre-meeting blackout.</p>
+
+<h2>5. WRDS Quant Signals</h2>
+<p class="note">Not used. <code>alpha_wrds_signals.csv</code> (10 tickers) has as_of_date 2026-09-17, which is 74 days old and outside the ~14-day freshness window, so no table is shown. Refreshing it would let future editions add momentum, volume-ratio and earnings-surprise factors.</p>
+
+<h2>6. Sources</h2>
+<ul class="src">
+<li>https://www.kiplinger.com/investing/stocks/stocks-close-out-volatile-november-with-a-win-stock-market-today (published 4:09 PM ET: closing index levels and November performance; closing moves for ANT, PANW, NET, NVDA, GOOGL, AVGO, GEV, LOW; Huang testimony; Morgan Stanley Wilson and Marshall quotes)</li>
+<li>https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-crypto-141605527.html (quote strip as of 3:35 PM ET: indexes, 10-yr 4.923%, VIX, NVDA, CRM, MRVL, ANT; live posts on NVDA safeguards, memory leadership, software sell-off, MCHP, FCNCA, Dec 6 trading hours)</li>
+<li>https://finance.yahoo.com/technology/article/nvidia-the-openai-crystal-ball-and-a-curiously-strong-us-consumer-what-to-watch-this-week-175846096.html (week-ahead economic and earnings calendar with consensus; Huang House Dec 1 and Senate Banking Dec 3 schedule)</li>
+<li>https://www.stocktitan.net/articles/stock-market-today-live-november-30-2026 (updated 3:14 PM ET: 3:01 PM prints for WDC, STX, SKHY, PANW, NET, TSLA, MCHP; movers table for SLGL, SMMT, LIND, BRAI, XRN, AAPG, GILT, CHA, KNTK, DBVT, QSPC; calendar)</li>
+<li>https://api.finexus.net/api/news/earnings/130704/html (Rubrik Q3 FY27 results and after-hours move; internal inconsistencies noted)</li>
+<li>Search-result summaries (not fetched in full): https://fourweekmba.com/ai-alphabet-jumps-6-4-best-day-since-july-27-below-may-high (fetch failed); https://unusualwhales.com/news/rubrik-earnings-preview-implied-move-2026-11-30; https://api.finexus.net/api/news/earnings/130532/html (STX Morgan Stanley upgrade); https://www.gurufocus.com/news/9230188/western-digital-stocks-surge-896-as-storage-names-extend-rebound; https://www.cnbc.com/2026/11/23/crowdstrike-zscaler-aquisition-ai-cyberattacks.html and https://www.crowdstrike.com/en-us/press-releases/crowdstrike-to-acquire-zscaler-bringing-network-security-and-zero-trust-to-the-falcon-platform/ (Nov 23 deal context); https://stocktwits.com/news-articles/markets/equity/tsla-stock-climbs-amid-reports-of-space-x-tie-up-as-early-as-december/cNGCBV8R9O5 (Tesla Dec 3 meeting; Bloomberg Nov 12)</li>
+<li>Continuity: alpha_report_2026-11-30_premarket.html, _open.html, _midday.html, _afternoon.html (this folder). Earlier-edition figures (SMMT volume, NAND/DRAM pricing, OKTA guidance, Coinotag $12B, Wells Fargo CRM PT, FedWatch odds, Chicago PMI) are carried over from those briefs and their cited sources.</li>
+<li>Could not be retrieved: cnbc.com/2026/11/30/stocks-moving-the-most-today-live-updates.html and cnbc.com/2026/11/29/stock-market-today-live-updates.html (client errors); benzinga.com closing article (client error); fourweekmba.com (client error).</li>
+</ul>
+
+<div class="disc">This report is generated automatically for informational and research purposes only. It is not personalized investment advice, and nothing here should be interpreted as a recommendation to buy or sell any security. Do your own due diligence and consult a licensed financial advisor before making investment decisions.</div>
+</div></body></html>
