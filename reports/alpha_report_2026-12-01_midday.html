@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Alpha Report 2026-12-01 – Midday Edition</title>
+<style>
+:root{--bg:#f5f6f8;--fg:#1c2330;--card:#fff;--line:#d5d9e0;--th:#e8ebf0;--muted:#555;--dn:#b3261e;--up:#1b7a3d;--tag:#1c2330;--tagfg:#fff;--amber:#8a5a00}
+@media (prefers-color-scheme:dark){:root{--bg:#14171c;--fg:#e4e7ec;--card:#1d2128;--line:#343a44;--th:#262b33;--muted:#a7adb7;--dn:#ff8a80;--up:#7fd99a;--tag:#e4e7ec;--tagfg:#14171c;--amber:#f2c46b}}
+body{font-family:Segoe UI,Arial,sans-serif;background:var(--bg);color:var(--fg);margin:0;padding:24px 16px;line-height:1.5}
+.w{max-width:960px;margin:0 auto}
+h1{margin:0 0 4px}h2{border-bottom:2px solid var(--fg);padding-bottom:4px;margin-top:32px}h3{margin:20px 0 6px;font-size:16px}
+.tag{display:inline-block;background:var(--tag);color:var(--tagfg);padding:2px 10px;border-radius:12px;font-size:13px}
+.tbl{overflow-x:auto}
+table{border-collapse:collapse;width:100%;background:var(--card);font-size:14px}
+th,td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top}th{background:var(--th)}
+td.n{white-space:nowrap}
+tr.sec td{background:var(--th);font-weight:600}
+.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px 16px;margin:12px 0}
+.dn{color:var(--dn);font-weight:600}.up{color:var(--up);font-weight:600}.am{color:var(--amber);font-weight:600}
+.note{font-size:13px;color:var(--muted)}
+.banner{background:var(--card);border:2px solid var(--amber);border-radius:8px;padding:10px 14px;margin:14px 0}
+.conf{display:inline-block;border:1px solid var(--line);border-radius:10px;padding:0 8px;font-size:12px}
+ul.src{font-size:13px;color:var(--muted);word-break:break-all}
+.disc{margin-top:32px;font-size:12px;color:var(--muted);border-top:1px solid var(--line);padding-top:10px}
+</style>
+</head>
+<body><div class="w">
+<h1>Alpha Research Brief</h1>
+<div><span class="tag">Midday Edition</span> &nbsp; Tuesday, December 1, 2026 &middot; S&amp;P 500 <span class="up">7,404.37 (+0.82%)</span> &middot; Nasdaq Comp. <span class="up">+1.16%</span> &middot; Nasdaq 100 <span class="up">+1.39%</span> &middot; Dow <span class="up">51,008.88 (+0.36%)</span> &middot; 10-yr <span class="dn">5.06% (+13 bp)</span> &middot; VIX <span class="up">19.56 (&minus;10.9%)</span> &middot; WTI $86.02 (+4.4%) &middot; Gold $3,625 (&minus;1.1%) &middot; BTC ~$60.7k (+3.4%) <span class="note">(Investing.com panel, captured ~1:15 PM ET)</span></div>
+
+<div class="banner"><b class="am">Stocks recovered the post-data dip even though yields kept rising.</b> The Open Edition flagged a rates-capped rally: the S&amp;P fell from ~7,396 to ~7,360 by 10:14 AM after ISM (55.4) and JOLTS (7.74M) pushed the 10-year through 5%. Since then the yield has climbed further to <b>~5.06%</b> (+13 bp on the day), yet the S&amp;P is back near the morning high at <b>~7,404 (+0.8%)</b>, the Nasdaq 100 is up ~1.4%, and the Dow has turned positive (+0.4%). VIX fell ~11% to below 20. By late morning communication services led, while basic materials and financials lagged (Motley Fool, 11:32 AM). <b>Leadership is still narrow and AI-hardware-led:</b> AMD (+7.3%), Micron (+4.0%), Cerebras (+27% late morning, cooling to ~+16&ndash;19%), neoclouds (NBIS +12%, CRWV +8%). Software and services are being sold: <b>Microsoft &minus;2.5%</b> and Accenture &minus;4%. Healthcare services is the weakest group (CAH, UHS, CNC, HCA, ELV down 3.7&ndash;5.3%). NVDA is still the most active stock, but its gain has eased from +4.2% at 11:03 to ~+3.0%. Overall tone: <b>risk-on, ignoring rates for now, with a widening split between AI hardware (bought) and software/IT services (sold).</b></div>
+
+<p class="note"><b>Timing note:</b> this scheduled run started at ~1:10 PM ET, about an hour after the planned noon slot. Quotes come from snapshots between ~11:03 AM (StockTitan) and ~1:15 PM ET (Investing.com panels). Moves are vs. Monday's (Nov 30) close. Where sources differ, both figures are shown. <b>WRDS signals not used:</b> the only file, <code>alpha_wrds_signals.csv</code>, has as_of_date 2026-09-17 (75 days old), outside the ~14-day window. <b>Disclosure:</b> this brief is written by Claude, an Anthropic model. Anthropic (ANT) is up ~4.1% on ~121M shares (2nd most active) and appears in several mover lists. It is noted for completeness only and is not discussed as a candidate.</p>
+
+<h2>1. Follow-Up on Earlier Calls</h2>
+<p class="note">Compared with this morning's Pre-Market Edition (~7:30&ndash;8:15 AM ET) and Open Edition (data ~9:42&ndash;10:20 AM ET).</p>
+<div class="tbl"><table>
+<tr><th>Name / call</th><th>Pre-market</th><th>Open (~10:15)</th><th>Midday (~11:00&ndash;1:15)</th><th>Verdict</th></tr>
+<tr><td>NVDA: "legs, but capped"</td><td class="n">+2.8% to +5.3%</td><td class="n up">+4.0%</td><td class="n up">+4.2% (11:03) → +3.0% ($157.06)</td><td><b>Held, but fading.</b> Gave back ~1 pt from its late-morning high on very heavy volume (141M shares).</td></tr>
+<tr><td>AMD / AVGO: "legs"</td><td class="n">+1.3% / +2.2%</td><td class="n up">+3.9&ndash;6.9% / +3&ndash;4%</td><td class="n up">AMD +7.3% ($459.20); AVGO +3.4% ($335.42, mid-morning)</td><td><b>Played out.</b> AMD made new session highs. No fresh AVGO quote after mid-morning.</td></tr>
+<tr><td>MU</td><td class="n">~+4.7% (unconfirmed)</td><td class="n up">+2.6%</td><td class="n up">+4.0% ($718.22, 21.6M)</td><td><b>Recovered</b> the early fade.</td></tr>
+<tr><td>BE: momentum, high fade risk</td><td class="n">+5.9% to +10.2%</td><td class="n up">+15.5% to +18.8%</td><td class="n up">+16.5% (10:02) / +16.75% (~11:55)</td><td><b>Held.</b> The fade did not come. It stayed above the $222 level flagged in the Open Edition.</td></tr>
+<tr><td>RBRK: gap holds, no bounce</td><td class="n dn">&minus;16.6% to &minus;20.2%</td><td class="n dn">&minus;16% to &minus;19%</td><td class="n dn">&minus;13.2% to &minus;15.3%</td><td><b>Gap held, slight improvement.</b> It narrowed ~2&ndash;4 pts but is still near the lows.</td></tr>
+<tr><td>Crypto proxies (MSTR/COIN), HOOD</td><td class="n up">+7&ndash;9%</td><td class="n up">+7&ndash;8%</td><td class="n up">MSTR +7.6%; COIN +6.5% to +8.7%; HOOD n/a</td><td><b>Held.</b> BTC firm near $60.7k. No midday HOOD quote found.</td></tr>
+<tr><td>TSLA</td><td class="n">+0.3% to +0.6%</td><td class="n up">+1.6%</td><td class="n up">+2.2% ($422.65)</td><td><b>Extended</b> modestly.</td></tr>
+<tr><td>Macro: "10-yr at 5% caps the rally"</td><td class="n">&mdash;</td><td>S&amp;P 7,396 → 7,360 after data</td><td>S&amp;P ~7,404 with 10-yr 5.06%</td><td><b>Reversed.</b> Equities shrugged off the higher yield. This is the main midday surprise.</td></tr>
+</table></div>
+
+<h2>2. Midday Movers</h2>
+<p class="note">% vs. Monday close. Volume = shares traded at the snapshot. Sources: Investing.com panels (~1:15 PM), StockTitan (11:03 AM), Motley Fool (11:32&ndash;11:55 AM).</p>
+<div class="tbl"><table>
+<tr><th>Ticker</th><th>Move</th><th>Volume / note</th></tr>
+<tr class="sec"><td colspan="3">Gainers</td></tr>
+<tr><td>CBRS (Cerebras)</td><td class="n up">+27% (11:03) → +16&ndash;19% (~1 PM)</td><td>Multiyear Nvidia inference partnership (5:00 AM release). Stock had been ~46% below its $185 IPO price.</td></tr>
+<tr><td>SLS / HUT / IREN</td><td class="n up">+14% to +17% / +10&ndash;12%</td><td>HUT: $7.2B AI data-center lease; IREN in sympathy</td></tr>
+<tr><td>BE (Bloom Energy)</td><td class="n up">+16&ndash;17%</td><td>Third day of the SpaceX Starbase fuel-cell story</td></tr>
+<tr><td>VICR (Vicor)</td><td class="n up">+6% to +13%</td><td>Patent license to a major hyperscaler from Jan 1, 2027</td></tr>
+<tr><td>NBIS (Nebius)</td><td class="n up">+11.9% ($106.64)</td><td>20.5M; neocloud beta</td></tr>
+<tr><td>CRWV (CoreWeave)</td><td class="n up">+8.3% ($51.94)</td><td>33.1M</td></tr>
+<tr><td>MSTR / COIN</td><td class="n up">+7.6% / +6.5&ndash;8.7%</td><td>BTC +3.4%</td></tr>
+<tr><td>SMCI</td><td class="n up">+7.6%</td><td>18.4M; server sympathy</td></tr>
+<tr><td>AMD &#9733;</td><td class="n up">+7.3% ($459.20)</td><td>17.2M; new session high vs. open-report $457.34</td></tr>
+<tr><td>GLW (Corning)</td><td class="n up">+7.3%</td><td>4.8M; optical/AI data-center beta</td></tr>
+<tr><td>PLTR</td><td class="n up">+5.4% to +6.1%</td><td>Stifel initiation, Buy, $205 PT</td></tr>
+<tr><td>MU &#9733;</td><td class="n up">+4.0% ($718.22)</td><td>21.6M</td></tr>
+<tr><td>ANET</td><td class="n up">+3.7% to +5.9%</td><td>AI networking</td></tr>
+<tr><td>AVGO &#9733;</td><td class="n up">+3.4% ($335.42)</td><td>Mid-morning (Tickeron)</td></tr>
+<tr><td>NVDA &#9733;</td><td class="n up">+3.0% ($157.06)</td><td><b>141.0M</b>, most active; down from +4.2% at 11:03</td></tr>
+<tr><td>META &#9733;</td><td class="n up">+2.9% ($651.84)</td><td>&mdash;</td></tr>
+<tr><td>TSLA &#9733;</td><td class="n up">+2.2% ($422.65)</td><td>20.7M</td></tr>
+<tr><td>GOOGL &#9733;</td><td class="n up">+1.9% ($300.86)</td><td>Improved from +0.9% at the open</td></tr>
+<tr><td>AMZN &#9733;</td><td class="n">&minus;1.0% (Fool ~noon) / +0.4% ($259.86, Investing ~1:15)</td><td>Turned positive? Sources conflict. $13B convertible notes offering announced at 7:01 AM.</td></tr>
+<tr class="sec"><td colspan="3">Losers</td></tr>
+<tr><td>PCVX (Vaxcyte)</td><td class="n dn">&minus;23.3%</td><td>VAX-31 infant Phase 2 data; swung from +24% pre-market</td></tr>
+<tr><td>PRGS (Progress Software)</td><td class="n dn">&minus;13% to &minus;17%</td><td>CEO transition (Gupta retiring)</td></tr>
+<tr><td>RBRK (Rubrik)</td><td class="n dn">&minus;13.2% to &minus;15.3%</td><td>Sequential guide-down; net-new ARR slowdown</td></tr>
+<tr><td>CAH / UHS / CNC / HCA / ELV</td><td class="n dn">&minus;3.7% to &minus;5.3%</td><td>Healthcare services selloff widened since the open; no single catalyst found</td></tr>
+<tr><td>ACN (Accenture)</td><td class="n dn">&minus;4.0%</td><td>2.1M; IT-services pressure; no company-specific catalyst found</td></tr>
+<tr><td>MSFT &#9733;</td><td class="n dn">&minus;2.5% ($474.98)</td><td>17.7M; Amazon "Quick" Office rivals, EU DMA risk</td></tr>
+<tr><td>AAPL &#9733;</td><td class="n dn">&minus;1.1% ($350.08)</td><td>No new catalyst</td></tr>
+</table></div>
+<p class="note">&#9733; = fixed watchlist. No time-stamped midday quote was found for TSM, ORCL, CRM, ASML, QCOM or INTC. The SMH chip ETF was +3.0% at 11:03 and the SOX ~+3% intraday, so semis held up broadly. CRM reports Wednesday after the close.</p>
+
+<h2>3. Midday Alpha Candidates</h2>
+<p class="note">These are worth investigating further, not recommendations. Confidence reflects evidence quality and setup clarity, not expected return.</p>
+
+<div class="card"><h3>1. AMD (AMD): +7.3% ($459.20), still making session highs <span class="conf">Confidence: Medium</span></h3>
+<p><b>Thesis:</b> This is the cleanest relative-strength signal of the day. AMD was +1.3% pre-market, +3.9&ndash;6.9% at the open and +7.3% at ~1:15 PM. It is still rising while NVDA eases. That suggests money is rotating <i>within</i> AI semis toward names with less Washington headline risk. It also fits the morning "AI without Nvidia headline risk" framing. Micron's recovery from +2.6% to +4.0% points the same way: the chip bid has spread beyond NVDA.</p>
+<p><b>Evidence:</b> Investing.com panel (AMD $459.20, +7.34%, 17.2M; MU $718.22, +4.02%); Open Edition (AMD open $439.52); Longbridge (SOX +3% intraday); Benzinga/TradingView (sector-wide move; Huang's remarks eased blanket export-control fears).</p>
+<p><b>Risks into the close:</b> <b>Marvell reports after the close</b> (options imply ~9&ndash;11%), a direct read for custom silicon and AI networking. AMD is still ~30%+ below its 52-week high, so this is a rebound from a weak base. Yields at 5.06% have not hurt yet but could matter in the last hour. A CNBC-quoted analyst warned AMD/AVGO could face similar export controls. An insider Form 144 was filed on Nov 30.</p></div>
+
+<div class="card"><h3>2. Microsoft (MSFT): &minus;2.5% ($474.98), a mega-cap laggard in a risk-on tape <span class="conf">Confidence: Medium</span></h3>
+<p><b>Thesis:</b> MSFT is falling on a day the Nasdaq 100 is up ~1.4%. Its decline deepened from &minus;1.8% at $478.52 around 10:24 AM to &minus;2.5% by ~1:15 PM. Investing.com calls this its lowest level of the session, well below the $559.15 52-week high. One report says it is near the lowest since August. The main catalyst is AWS's re:Invent launch of <b>Quick Docs, Quick Sheets and Quick Slides</b>, aggressively priced AI-native apps aimed directly at Word, Excel and PowerPoint. Added to that: an expected EU DMA "gatekeeper" designation for Azure before year-end, and Steve Eisman's comments on how concentrated hyperscaler AI revenue is. Accenture (&minus;4%) and Progress (&minus;13% to &minus;17%) suggest a broader <b>"AI disrupts software and services"</b> rotation, the mirror image of the hardware bid. MSFT was not in the open report's quotes. It is a new midday development.</p>
+<p><b>Evidence:</b> Investing.com "Why is Microsoft stock sliding today?" (10:24 AM; panel at ~1:15 PM shows &minus;2.51%, 17.7M); Kalkine and MoneyCheck (Amazon Office rivals; analysts see limited near-term revenue risk but pressure on Office pricing power); Motley Fool ticker (&minus;2.5%, $475.19 ~noon).</p>
+<p><b>Risks / what flips it:</b> Analysts largely call the near-term revenue risk from Amazon's apps limited, so this could be an overreaction that mean-reverts. The DMA designation is expected, not confirmed. CRM's results Wednesday will be the next software read-through. Rising yields hurt long-duration software, but they have not hurt equities overall today.</p></div>
+
+<div class="card"><h3>3. Cerebras Systems (CBRS): +27% at 11:03, cooling to ~+16&ndash;19% by ~1 PM, on the Nvidia partnership <span class="conf">Confidence: Low&ndash;Medium</span></h3>
+<p><b>Thesis:</b> This is a concrete, primary-sourced catalyst. Cerebras announced a multiyear deal with Nvidia that splits inference work between the two. Nvidia GB300 NVL72 racks handle the prompt ("prefill"). Cerebras CS-3 systems generate the output tokens ("decode"). Nvidia's Dynamo software coordinates the handoff. There is a 2027 roadmap covering Vera Rubin and CS-4/CS-5, and availability through Cerebras Cloud is expected this year (Reuters, via search summaries). Barclays argues the deal counters the bear case that the technology was a "flash in the pan". The stock had closed Monday at $99.56, ~46% below its $185 May IPO price. The gain held at +25&ndash;27% through ~11:30 AM. It has since <b>cooled to roughly +16&ndash;19%</b>: one report had it +19.2% at 1:01 PM, and Investing.com's live chip showed +16.2% at ~1:10 PM. That is still a large gain, but the afternoon fade is underway. The question into the close is whether it stabilizes near +15&ndash;20% or keeps giving back.</p>
+<p><b>Evidence:</b> StockTitan (+26.9% at 11:03; Cerebras release); Investing.com (+26.0%, 10:36 AM; chip +16% at a later refresh); Motley Fool (+24.9% at 11:32); Benzinga (Barclays; Nvidia is <i>not</i> taking a stake); Parameter, PC Guide, MarketScreener.</p>
+<p><b>Risks:</b> No financial terms or order value were disclosed. The structure also makes Cerebras partly <i>dependent</i> on the Nvidia stack, not purely a competitor. Recent IPOs can swing sharply into the close, and the ~8&ndash;10 pt giveback since late morning shows profit-taking has started.</p></div>
+
+<div class="card"><h3>4. NVIDIA (NVDA): +3.0% ($157.06), still the most active stock but past its late-morning high <span class="conf">Confidence: Medium (holds green) / Low (new highs)</span></h3>
+<p><b>Thesis:</b> The Open Edition expected continuation, and that happened until ~11:00 (+4.2%). Since then NVDA has eased about a point, while its <i>partners</i> (Cerebras, Infleqtion) and peers (AMD, MU) have done better. StockTitan's summary: "smaller AI companies that announced work with Nvidia rose far more than Nvidia itself." Volume of 141M by ~1:15 PM is very high, so the stock is being actively distributed into strength, not ignored. The news flow is all known: Kyber Galaxy space system with SpaceX, a $500B US manufacturing pledge, the Cerebras deal, and prepared remarks on export compliance. The remaining risk is a leak from the closed-door Congressional interview.</p>
+<p><b>Evidence:</b> StockTitan (11:03 +4.20%; Kyber Galaxy details from the Nvidia release); Investing.com panel (+2.96%, 140.99M); Motley Fool ticker (+3.1%, $157.28).</p>
+<p><b>Risks:</b> The GC interview is Wednesday and the public Senate Banking hearing is Thursday. The government-stake reports are unconfirmed. Ex-dividend is Dec 2 ($0.25, immaterial). Watch whether NVDA holds +2.5&ndash;3% into the close or keeps giving back gains while AMD rises. A widening gap would support the rotation-within-semis reading.</p></div>
+
+<div class="card"><h3>5. Bloom Energy (BE): +16&ndash;17%, the expected fade has not happened <span class="conf">Confidence: Low</span></h3>
+<p><b>Thesis:</b> Two editions flagged fade risk. Instead BE has held +15.5&ndash;17% from 10:00 to midday (+16.75% at ~11:55, per the Fool ticker). That is a ~35&ndash;40% two-day move on a SpaceX permit filing for ~4.3 GW of fuel cells at a $24B Starbase AI site. Holding the gain through midday suggests buyers are absorbing the retail selling JPMorgan warned about. The setup into the close is binary: hold or a late fade.</p>
+<p><b>Evidence:</b> StockTitan (+16.5% at 10:02); Motley Fool (+15.8&ndash;16.75%; "major power systems contract for a $24 billion Texas data center project"); Benzinga headline ("Bloom Energy Soars 17%"; page fetch failed).</p>
+<p><b>Risks:</b> The catalyst is a permit filing, not a confirmed contract value. The Fool's "secured a contract" framing is stronger than the original Bloomberg report. Extended momentum names tend to see late-day profit-taking. A drop below ~$210 would signal a fade.</p></div>
+
+<div class="card"><h3>6. Healthcare services: CAH, UHS, CNC, HCA, ELV down 3.7&ndash;5.3% <span class="conf">Confidence: Low (no catalyst identified)</span></h3>
+<p><b>Thesis:</b> This group was flagged at the open at &minus;3.3% to &minus;3.6% and has <i>widened</i> to &minus;4.5% to &minus;5.3% while the market rallied. Cardinal Health and Baxter have joined. A sustained, sector-wide move with no headline found is worth digging into. Possible drivers: policy news (ACA subsidy or Medicaid debate after November's post-election rally in hospitals), a rotation out of defensives into AI beta, or an analyst action not yet reported. UnitedHealth is down 13.6% over the past month (Yahoo).</p>
+<p><b>Evidence:</b> Investing.com losers panel (~1:15 PM); Open Edition; 24/7 Wall St. (Nov 5 hospital rally on Democratic gains in Congress).</p>
+<p><b>Risks:</b> Without an identified catalyst this could be pure rotation that reverses on any risk-off turn. Volumes are moderate (0.3&ndash;2.9M), so it may not be institutional liquidation.</p></div>
+
+<h2>4. WRDS Quant Signals</h2>
+<p class="note">Not used. <code>alpha_wrds_signals.csv</code> has as_of_date 2026-09-17, 75 days old and outside the ~14-day freshness window. Refreshing the WRDS export would restore the momentum, volume-ratio and earnings-surprise factors.</p>
+
+<h2>5. Sources</h2>
+<ul class="src">
+<li>C:\Users\phc220001\OneDrive\alpha\alpha_report_2026-12-01_open.html (Open Edition, including its pre-market comparison)</li>
+<li>C:\Users\phc220001\OneDrive\alpha\alpha_wrds_signals.csv (checked; stale)</li>
+<li>https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-midday-dec-1-markets-edge-higher-as-stocks-attempt-recovery-from-worst-november-since-2008/</li>
+<li>https://www.investing.com/news/stock-market-news/why-is-microsoft-stock-sliding-today-93CH-5059097 (article + index, rates, commodities and market-movers panels)</li>
+<li>https://www.investing.com/news/stock-market-news/palantir-cerebras-among-market-cap-stock-movers-on-tuesday-93CH-5059123</li>
+<li>https://www.stocktitan.net/articles/stock-market-today-live-december-1-2026</li>
+<li>https://www.benzinga.com/trading-ideas/movers/26/12/63739725/why-is-cerebras-systems-stock-skyrocketing-tuesday (search summary)</li>
+<li>https://www.benzinga.com/analyst-stock-ratings/analyst-color/26/12/63753003/cerebras-stock-nvidia-deal-barclays-flash-in-the-pan (search summary)</li>
+<li>https://parameter.io/cerebras-cbrs-stock-jumps-26-as-nvidia-deal-splits-ai-work-between-chips/ (search summary)</li>
+<li>https://www.marketscreener.com/news/cerebras-shares-surge-on-nvidia-tie-up-to-speed-up-ai-agents-ce7851dfde8ff022 (search summary)</li>
+<li>https://kalkine.com/news/technology/microsoft-nasdaqmsft-stock-slips-pre-market-today-as-amazon-web-services-targets-office-with-new-ai-tools (search summary)</li>
+<li>https://moneycheck.com/microsoft-msft-stock-drops-as-amazon-launches-rival-office-apps/ (search summary)</li>
+<li>https://www.tradingview.com/news/benzinga:5fa40f646094b:0-what-s-going-on-with-nvidia-amd-broadcom-stocks-tuesday/ (search summary)</li>
+<li>https://longbridge.com/en/news/307369883 (SOX +3% intraday; search summary)</li>
+<li>https://tickeron.com/blogs/why-is-broadcom-inc-avgo-stock-up-3-43-today-51939/ (search summary)</li>
+<li>https://api.finexus.net/api/news/earnings/131013/html (Micron; search summary)</li>
+<li>https://leprivatebanker.com/2026/12/01/stocks-extend-rebound-as-ai-shares-revive-while-10-year-yield-climbs-back-above-5-and-oil-jumps-about-5/ (search summary)</li>
+<li>https://247wallst.com/investing/2026/11/05/hospital-stocks-soared-as-democrats-took-congress/ (context; search summary)</li>
+<li>https://finance.yahoo.com/healthcare/articles/decide-unitedhealth-stock-over-next-131214215.html (context; search summary)</li>
+<li><b>Fetch failed:</b> https://www.benzinga.com/markets/equities/26/12/63760491/stock-market-today-nvidia-bloom-energy-spacex-oil-yields and https://aroundprague.cz/en/news/us/stock-market-today-dow-flat-s-p-500-up-0-37-nasdaq-gains-0-53-as-nvidia-leads (headlines only). The Yahoo Finance live blog could not be fetched in this run.</li>
+</ul>
+
+<div class="disc">This report is generated automatically for informational and research purposes only. It is not personalized investment advice, and nothing here should be interpreted as a recommendation to buy or sell any security. Do your own due diligence and consult a licensed financial advisor before making investment decisions.</div>
+</div></body></html>
