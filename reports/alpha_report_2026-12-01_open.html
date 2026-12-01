@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Alpha Report 2026-12-01 – Open Edition</title>
+<style>
+:root{--bg:#f5f6f8;--fg:#1c2330;--card:#fff;--line:#d5d9e0;--th:#e8ebf0;--muted:#555;--dn:#b3261e;--up:#1b7a3d;--tag:#1c2330;--tagfg:#fff;--amber:#8a5a00}
+@media (prefers-color-scheme:dark){:root{--bg:#14171c;--fg:#e4e7ec;--card:#1d2128;--line:#343a44;--th:#262b33;--muted:#a7adb7;--dn:#ff8a80;--up:#7fd99a;--tag:#e4e7ec;--tagfg:#14171c;--amber:#f2c46b}}
+body{font-family:Segoe UI,Arial,sans-serif;background:var(--bg);color:var(--fg);margin:0;padding:24px 16px;line-height:1.5}
+.w{max-width:960px;margin:0 auto}
+h1{margin:0 0 4px}h2{border-bottom:2px solid var(--fg);padding-bottom:4px;margin-top:32px}h3{margin:20px 0 6px;font-size:16px}
+.tag{display:inline-block;background:var(--tag);color:var(--tagfg);padding:2px 10px;border-radius:12px;font-size:13px}
+.tbl{overflow-x:auto}
+table{border-collapse:collapse;width:100%;background:var(--card);font-size:14px}
+th,td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top}th{background:var(--th)}
+td.n{white-space:nowrap}
+tr.sec td{background:var(--th);font-weight:600}
+.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px 16px;margin:12px 0}
+.dn{color:var(--dn);font-weight:600}.up{color:var(--up);font-weight:600}.am{color:var(--amber);font-weight:600}
+.note{font-size:13px;color:var(--muted)}
+.banner{background:var(--card);border:2px solid var(--amber);border-radius:8px;padding:10px 14px;margin:14px 0}
+.conf{display:inline-block;border:1px solid var(--line);border-radius:10px;padding:0 8px;font-size:12px}
+ul.src{font-size:13px;color:var(--muted);word-break:break-all}
+.disc{margin-top:32px;font-size:12px;color:var(--muted);border-top:1px solid var(--line);padding-top:10px}
+</style>
+</head>
+<body><div class="w">
+<h1>Alpha Research Brief</h1>
+<div><span class="tag">Open Edition</span> &nbsp; Tuesday, December 1, 2026 &middot; S&amp;P 500 <span class="up">7,358.69 (+0.19%)</span> &middot; Nasdaq Comp. <span class="up">24,556.15 (+0.31%)</span> &middot; Dow <span class="dn">50,761.01 (&minus;0.12%)</span> &middot; Russell 2000 <span class="up">2,756.55 (+0.19%)</span> &middot; 10-yr <span class="dn">5.00% (+7.7 bp)</span> &middot; VIX 20.09 &middot; WTI $86.56 (+5.1%) <span class="note">(Yahoo Finance header, ~10:14 AM ET)</span></div>
+
+<div class="banner"><b class="am">A strong chip-led open faded once the 10-year yield hit 5%.</b> At 9:54 AM ET the S&amp;P 500 was up 0.69%, the Nasdaq up 0.67% and the Dow up 0.27% (TipRanks). The S&amp;P cash index peaked near <b>7,396</b> at 9:59. The 10:00 data then came in mixed but firm: <b>ISM manufacturing 55.4</b> (vs. 55.0 expected; prices paid cooled to 70.2 from 75.2) and <b>JOLTS openings 7.74M</b> (vs. ~7.33&ndash;7.46M expected). The 10-year crossed <b>5.00%</b> (Bloomberg: as high as 5.01%), and by 10:14 the S&amp;P had given back ~36 points to 7,360 (+0.2%), with the Dow slightly negative (FatTail, Yahoo). Oil (+4&ndash;5% on renewed Hormuz/Houthi attacks) added to the rates pressure. <b>Semis held up much better than the index:</b> SOXX/SMH were up ~3% pre-market, and NVDA (+~4%), AMD (+4&ndash;7%) and AVGO (+3&ndash;4%) kept their gaps after Jensen Huang's prepared remarks said Nvidia complied with export controls. Overall tone: <b>risk-on in AI hardware and crypto proxies, capped by rates; breadth narrow.</b></div>
+
+<p class="note"><b>Timing note:</b> this scheduled run started at ~11:05 AM ET, about 95 minutes after the open rather than the planned 30. Most market data below was captured between ~9:42 and ~10:20 AM ET (the latest time-stamped quotes the sources provided). The tape may have moved since. Moves are vs. Monday's (Nov 30) close unless marked "since open". Several Yahoo Finance quote and screener pages returned cached data from other dates (e.g. a Nov 4 most-active list), so they were <b>not used</b>. CNBC's movers page and MLQ.ai returned errors. <b>WRDS signals not used:</b> the only file, <code>alpha_wrds_signals.csv</code>, is dated 2026-09-17 (75 days old), outside the ~14-day window. <b>Disclosure:</b> this brief is written by Claude, an Anthropic model. Anthropic (ANT) traded ~+3.6% this morning and an Anthropic research statement eased crypto worries; both are noted for completeness only and ANT is not discussed as a candidate.</p>
+
+<h2>1. Pre-Market vs. Open</h2>
+<p class="note">Compared with this morning's Pre-Market Edition (generated ~7:30&ndash;8:15 AM ET).</p>
+<div class="tbl"><table>
+<tr><th>Ticker</th><th>Pre-market (AM brief)</th><th>Early session</th><th>Verdict</th></tr>
+<tr><td>NVDA</td><td class="n">+2.8% to +5.3%</td><td class="n up">+4.0% ($158.64)</td><td><b>Held.</b> Settled mid-range of the pre-market band; prepared remarks added support.</td></tr>
+<tr><td>AMD</td><td class="n">+1.3%</td><td class="n up">+3.9% to +6.9% ($457.34)</td><td><b>Extended.</b> Opened $439.52 and kept climbing (~+4% since open).</td></tr>
+<tr><td>AVGO</td><td class="n">+2.2%</td><td class="n up">+3% to +4%</td><td><b>Extended</b> modestly.</td></tr>
+<tr><td>MU</td><td class="n">~+4.7% (unconfirmed)</td><td class="n up">+2.6% ($708.40)</td><td><b>Partly faded.</b> One outlet reported a decline; sources conflict.</td></tr>
+<tr><td>BE</td><td class="n">+5.9% to +10.2%</td><td class="n up">+15.5% to +18.8% ($222&ndash;229)</td><td><b>Extended</b>; the expected opening fade did not happen in the first hour.</td></tr>
+<tr><td>MSTR / HOOD / COIN</td><td class="n">+8.9% / +7.2% / +6.8%</td><td class="n up">+8.4% / +7.3% / ~+7&ndash;8%</td><td><b>Held.</b> Bitcoin steady near $60.5&ndash;61k.</td></tr>
+<tr><td>TSLA</td><td class="n">+0.3% to +0.6%</td><td class="n up">+1.6% ($420.22)</td><td><b>Held / slightly better.</b></td></tr>
+<tr><td>RBRK</td><td class="n">&minus;16.6% to &minus;20.2%</td><td class="n dn">&minus;16% to &minus;19% (~$98)</td><td><b>Held</b> (no meaningful bounce).</td></tr>
+<tr><td>CPRT</td><td class="n">&minus;4.5% to &minus;7.5%</td><td class="n dn">&minus;4.2% ($30.63)</td><td><b>Held</b> near the shallow end.</td></tr>
+<tr><td>REF, PCVX, PHAR</td><td class="n">&minus;6% to &minus;9%, &minus;7.5%, +6%</td><td class="n">not verified</td><td>No time-stamped intraday quote found.</td></tr>
+</table></div>
+
+<h2>2. Opening Movers</h2>
+<p class="note">% vs. Monday close from the Investing.com market-movers panel (~10:00&ndash;10:20 AM ET) unless another source is named. Volume is shares traded at that snapshot.</p>
+<div class="tbl"><table>
+<tr><th>Ticker</th><th>Move</th><th>Volume / note</th></tr>
+<tr class="sec"><td colspan="3">Gainers</td></tr>
+<tr><td>BE (Bloom Energy)</td><td class="n up">+15.5% to +18.8%</td><td>23.2M; 3rd day of SpaceX Starbase fuel-cell story (MLQ/Yahoo, Investing.com)</td></tr>
+<tr><td>NBIS (Nebius)</td><td class="n up">+11.2%</td><td>15.0M; neocloud/AI-infra beta</td></tr>
+<tr><td>MSTR</td><td class="n up">+8.4%</td><td>11.4M; Bitcoin back above $60k</td></tr>
+<tr><td>CRWV (CoreWeave)</td><td class="n up">+7.8%</td><td>23.1M; AI-infra beta</td></tr>
+<tr><td>SMCI</td><td class="n up">+7.5%</td><td>12.0M; server sympathy</td></tr>
+<tr><td>HOOD</td><td class="n up">+7.3% ($74.37)</td><td>WSJ: weekend stock/ETF trading from January (MLQ/Yahoo)</td></tr>
+<tr><td>NCLH</td><td class="n up">+7.2%</td><td>9.1M; no catalyst found</td></tr>
+<tr><td>PLTR</td><td class="n up">+7.0%</td><td>9.3M; high-beta AI software rebound</td></tr>
+<tr><td>AMD &#9733;</td><td class="n up">+6.9%</td><td>11.1M; +~4% since $439.52 open (Investing.com)</td></tr>
+<tr><td>NVDA &#9733;</td><td class="n up">+4.0% ($158.64)</td><td><b>97.5M</b>, the most active name; Huang testimony + GTC DC</td></tr>
+<tr><td>AVGO &#9733;</td><td class="n up">+3% to +4%</td><td>Benzinga pre-mkt +2.96%; Upstox early session +4%</td></tr>
+<tr><td>MU &#9733;</td><td class="n up">+2.6%</td><td>14.0M</td></tr>
+<tr><td>INTC &#9733;</td><td class="n up">+2.6%</td><td>Semi sympathy (Upstox)</td></tr>
+<tr><td>META &#9733;</td><td class="n up">+2.5%</td><td>&mdash;</td></tr>
+<tr><td>TSLA &#9733;</td><td class="n up">+1.6%</td><td>12.2M; SpaceX-merger chatter in background</td></tr>
+<tr><td>GOOGL &#9733;</td><td class="n up">+0.9%</td><td>Consolidating Monday's +7.3%</td></tr>
+<tr class="sec"><td colspan="3">Losers</td></tr>
+<tr><td>RBRK (Rubrik)</td><td class="n dn">&minus;16% to &minus;19%</td><td>Sequential Q4 revenue guide-down (MLQ/Yahoo; CNBC headline)</td></tr>
+<tr><td>CPRT</td><td class="n dn">&minus;4.2%</td><td>6.1M; FQ1 results</td></tr>
+<tr><td>HCA / UHS / CNC</td><td class="n dn">&minus;3.3% to &minus;3.6%</td><td>Healthcare services weak; no single catalyst found</td></tr>
+<tr><td>WDAY</td><td class="n dn">&minus;3.5%</td><td>Software still under pressure; rates at 5% hurt long-duration names</td></tr>
+<tr><td>AAPL &#9733;</td><td class="n dn">&minus;0.9%</td><td>OpenAI trade-secret suit expanded (481 alleged secrets); no price catalyst</td></tr>
+<tr><td>AMZN &#9733;</td><td class="n dn">&minus;0.6%</td><td>&mdash;</td></tr>
+</table></div>
+<p class="note">&#9733; = fixed watchlist. No time-stamped intraday quote was found for MSFT, TSM, ORCL, CRM, ASML or QCOM. TSM was reported "advancing" with the semi group (Benzinga). CRM reports Wednesday after the close.</p>
+
+<h2>3. Opening Alpha Candidates</h2>
+<p class="note">These are worth investigating further, not recommendations. Confidence reflects evidence quality and setup clarity, not expected return.</p>
+
+<div class="card"><h3>1. NVIDIA (NVDA): +~4% ($158.64), gap held <span class="conf">Confidence: Medium</span></h3>
+<p><b>Thesis (legs, but capped):</b> The opening gap held in the middle of the pre-market range and NVDA was by far the most active stock (~97M shares by ~10:15). That points to real institutional participation rather than thin pre-market prints. Three supports overlapped. First, Huang's prepared remarks said Nvidia complied with all export-control laws and did not knowingly sell to diverters. Second, the Semafor report of a possible U.S. government stake. Third, GTC DC announcements: a space-based AI server built with SpaceX and Nemotron 4 open models. NVDA also lagged Monday's chip rally, so there was catch-up room. A move into midday looks more like continuation than fade, <i>as long as the closed-door session produces no damaging leak</i>.</p>
+<p><b>Evidence:</b> Investing.com movers panel (+3.99%, 97.45M); Benzinga/TradingView (pre-market +5.03% at $160.22); Yahoo Finance (prepared remarks, GTC DC); Investing.com AMD write-up (remarks "eased the most acute fears" about sweeping restrictions).</p>
+<p><b>Risks / what flips it:</b> The interview is closed-door and transcribed, so selective leaks could land intraday. The GC interview is Wednesday and the public Senate Banking hearing is Thursday. The stake idea is unconfirmed. A 10-year yield holding above 5% puts pressure on high-beta megacaps. NVDA goes ex-dividend Dec 2 ($0.25), which is immaterial.</p></div>
+
+<div class="card"><h3>2. AMD &amp; Broadcom (AMD / AVGO): +4&ndash;7% / +3&ndash;4%, both extended past pre-market <span class="conf">Confidence: Medium</span></h3>
+<p><b>Thesis (legs):</b> The morning brief framed these as "AI without Nvidia headline risk". At the open they did better than that: AMD went from +1.3% pre-market to as much as +6.9%, rising ~4% from its $439.52 open. Investing.com says the move is <i>sector-wide</i>. Huang's remarks eased fears of blanket export restrictions that would hit AMD too, and AMD management was at the UBS Global Technology &amp; AI Conference. A rally that keeps building after the open, while the index fades, is a relative-strength signal.</p>
+<p><b>Evidence:</b> Investing.com (AMD open $439.52, high $451.30, then $457.34 +6.91%); Upstox (AVGO +4%, AMD +4.8%, MU +2.6%, INTC +2.6%); Benzinga (SOXX/SMH +~3%). Morning context: Morgan Stanley made AVGO its top semi pick ($505 PT).</p>
+<p><b>Risks:</b> <b>Marvell reports after the close</b> (options imply ~9&ndash;11%), a direct custom-silicon read for AVGO. A CNBC-quoted analyst warned AMD/AVGO could face similar export controls. An insider Form 144 was filed for AMD on Nov 30. Both stocks remain ~30%+ below their 52-week highs, so the rebound comes from a weak base.</p></div>
+
+<div class="card"><h3>3. Bloom Energy (BE): +15&ndash;19% ($222&ndash;229), extended instead of fading <span class="conf">Confidence: Low</span></h3>
+<p><b>Thesis (momentum now, high fade risk into midday):</b> The pre-market brief flagged BE as prone to an opening fade after Monday's +18%. Instead it nearly doubled its pre-market gain (+5.9&ndash;10.2% → +18.8% at $228.58 early, per MLQ/Yahoo). It then eased to +15.5% ($222.16) by ~10:15 on 23M shares. That is a ~3% pullback from the early high, an early sign that the opening surge is being sold into. The catalyst (SpaceX permit filing for ~4.3 GW of fuel cells at a $24B Starbase AI facility, per Bloomberg) is concrete. But this is now a ~35&ndash;40% two-day move on a permit, not a signed contract.</p>
+<p><b>Evidence:</b> MLQ/Yahoo (+18.8%, $228.58); Investing.com panel (+15.46%, $222.16, 23.2M); TipRanks (Bloomberg report).</p>
+<p><b>Risks:</b> JPMorgan previously flagged heavy retail selling into strength. Watch whether $222 holds through midday. A break back below Monday's close plus the pre-market gap (~$205&ndash;210) would turn this into a fade. Upside risk: any SpaceX/Bloom contract confirmation.</p></div>
+
+<div class="card"><h3>4. Rubrik (RBRK): &minus;16% to &minus;19% (~$98), gap held, no bounce <span class="conf">Confidence: Medium (gap persistence) / Low (rebound)</span></h3>
+<p><b>Thesis (no reversal signal yet):</b> The gap held within its pre-market range, which argues against a quick "beat-and-raise overreaction" bounce today. TipRanks points to <b>slowing net new subscription ARR</b>, in addition to the sequential Q4 revenue guide-down ($456&ndash;458M vs. Q3's $461.5M), as the main disappointment. That is a growth-rate concern, harder to explain away than the APAC hardware and mix effects management cited. RBRK fell ~12% after its August beat on a similar net-new-ARR worry, so this is a repeat pattern.</p>
+<p><b>Evidence:</b> MLQ/Yahoo (&minus;15.9% at $98.30); CNBC movers headline ("nearly 19%"); TipRanks (net-new-ARR slowdown); TIKR (August precedent).</p>
+<p><b>Risks / what flips it:</b> <b>CrowdStrike and Okta report tonight.</b> Strong security prints could pull RBRK higher. Management is at the Barclays tech conference and could reframe the guide. Rates at 5% are a headwind for high-multiple software either way.</p></div>
+
+<div class="card"><h3>5. Robinhood (HOOD) + crypto proxies (MSTR, COIN): +7&ndash;8%, held <span class="conf">Confidence: Low&ndash;Medium</span></h3>
+<p><b>Thesis (holds while BTC &gt; $60k):</b> All three held their pre-market gains. Bitcoin is back near $60.5&ndash;61k (+2.5&ndash;3%) after Monday's sell-off on fears of an AI encryption breakthrough. That fear eased when Anthropic said its lattice-cryptography findings pose no immediate threat to the cryptography bitcoin uses (Yahoo/Bloomberg; see disclosure above). HOOD also has its own catalyst: the WSJ reports weekend trading for stocks and ETFs starting in January.</p>
+<p><b>Evidence:</b> MLQ/Yahoo (HOOD +7.30% at $74.37); Investing.com (MSTR +8.35%); Yahoo live blog (COIN, CRCL, GLXY, MSTR +7&ndash;9% pre-market; BTC above $61k).</p>
+<p><b>Risks:</b> High beta to BTC. A 5% 10-year yield and a likely Dec 9 hike hit speculative risk first. The bounce comes from a deep November drawdown, and weekend trading still needs regulatory review.</p></div>
+
+<div class="card"><h3>6. Macro watch: 10-year at 5% vs. the AI rebound <span class="conf">Confidence: Medium (as a driver)</span></h3>
+<p><b>Why it matters for midday:</b> The index pulled back from 7,396 to 7,360 right after the 10:00 prints, even though ISM prices cooled. Firmer JOLTS openings (+214k to 7.74M) pushed the 10-year through 5% (as high as 5.01&ndash;5.05% by different feeds). Oil rose ~5%. Fed funds futures had ~93% priced for a 25 bp hike on Dec 9 before the data. The pattern is chips and crypto up, while software (WDAY), healthcare services and the Dow lag. That is a narrow, rates-capped rally. If yields keep rising, the semis' relative strength (candidates 1&ndash;2) is the part to test.</p>
+<p><b>Evidence:</b> FatTail (ISM/JOLTS detail, SPX 9:59 → 10:14 path, RateWatch odds); Bloomberg headline (10-year past 5%); FXEmpire; Yahoo header quotes.</p></div>
+
+<h2>4. WRDS Quant Signals</h2>
+<p class="note">Not used. <code>alpha_wrds_signals.csv</code> has as_of_date 2026-09-17, 75 days old and outside the ~14-day freshness window. Refreshing the WRDS export would restore momentum, volume-ratio and earnings-surprise factors.</p>
+
+<h2>5. Sources</h2>
+<ul class="src">
+<li>C:\Users\phc220001\OneDrive\alpha\alpha_report_2026-12-01_premarket.html (this morning's Pre-Market Edition)</li>
+<li>https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-jensen-huang-151344304.html</li>
+<li>https://finance.yahoo.com/markets/stocks/live/nvidia-ceo-jensen-huang-testifies-as-companys-gtc-event-kicks-off-in-dc-143529681.html</li>
+<li>https://www.tipranks.com/news/u-s-stocks-start-december-on-a-positive-note-investors-weigh-jensen-huangs-congressional-testimony</li>
+<li>https://fattail.ai/ism-manufacturing-nov-jolts-oct-dec-9-hike/</li>
+<li>https://www.investing.com/news/stock-market-news/why-is-advanced-micro-devices-stock-rallying-today-93CH-5059084 (article + market-movers panel)</li>
+<li>https://www.tradingview.com/news/benzinga:5fa40f646094b:0-what-s-going-on-with-nvidia-amd-broadcom-stocks-tuesday/</li>
+<li>https://upstox.com/news/market-news/us-stocks/wall-street-extends-gains-as-nasdaq-dow-and-s-and-p-500-rise-up-to-0-6-nvidia-jumps-4-on-us-government-stake-purchase-reports/article-204275/</li>
+<li>https://mlq.ai/news/us-stocks-open-higher-as-amd-and-nvidia-rise-and-bloom-energy-jumps-19/ (search summary; page fetch failed)</li>
+<li>https://mlq.ai/news/us-futures-edge-up-after-novembers-loss-rubrik-sinks-16-premarket/ (search summary)</li>
+<li>https://www.cnbc.com/2026/12/01/stocks-moving-the-most-today-live-updates.html (headline only; page fetch failed)</li>
+<li>https://www.bloomberg.com/news/articles/2026-12-01/us-10-year-yield-rises-past-5-as-risk-assets-recover-oil-gains (headline/search summary)</li>
+<li>https://www.fxempire.com/forecasts/article/reaction-manufacturing-pmi-and-jolts-1648866 (search summary)</li>
+<li>https://investinglive.com/news/us-ism-manufacturing-pmi-for-november-55-4-versus-55-0-expected/ (search summary)</li>
+<li>https://www.investing.com/news/stock-market-news/nvidias-huang-defends-china-policy-warns-us-risks-ceding-ai-leadership-to-huawei-5058764 (search summary)</li>
+<li>https://www.tikr.com/blog/rubrik-stock-fell-12-after-beating-earnings-heres-why-the-market-wasnt-satisfied (August precedent; search summary)</li>
+<li>https://finance.yahoo.com/markets/stocks/most-active/ and https://finance.yahoo.com/quote/NVDA/ (consulted; both served cached data from other dates and were <b>not used</b>)</li>
+</ul>
+
+<div class="disc">This report is generated automatically for informational and research purposes only. It is not personalized investment advice, and nothing here should be interpreted as a recommendation to buy or sell any security. Do your own due diligence and consult a licensed financial advisor before making investment decisions.</div>
+</div></body></html>
