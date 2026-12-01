@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alpha Report 2026-12-01 – Close Edition</title>
+<style>
+:root{--bg:#f5f6f8;--fg:#1c2330;--card:#fff;--line:#d5d9e0;--th:#e8ebf0;--muted:#555;--dn:#b3261e;--up:#1b7a3d;--tag:#1c2330;--tagfg:#fff;--amber:#8a5a00}
+@media (prefers-color-scheme:dark){:root{--bg:#14171c;--fg:#e4e7ec;--card:#1d2128;--line:#343a44;--th:#262b33;--muted:#a7adb7;--dn:#ff8a80;--up:#7fd99a;--tag:#e4e7ec;--tagfg:#14171c;--amber:#f2c46b}}
+body{font-family:Segoe UI,Arial,sans-serif;background:var(--bg);color:var(--fg);margin:0;padding:24px 16px;line-height:1.5}
+.w{max-width:960px;margin:0 auto}
+h1{margin:0 0 4px}h2{border-bottom:2px solid var(--fg);padding-bottom:4px;margin-top:32px}h3{margin:20px 0 6px;font-size:16px}
+.tag{display:inline-block;background:var(--tag);color:var(--tagfg);padding:2px 10px;border-radius:12px;font-size:13px}
+.tbl{overflow-x:auto}
+table{border-collapse:collapse;width:100%;background:var(--card);font-size:14px}
+th,td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top}th{background:var(--th)}
+td.n{white-space:nowrap}
+tr.sec td{background:var(--th);font-weight:600}
+.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px 16px;margin:12px 0}
+.dn{color:var(--dn);font-weight:600}.up{color:var(--up);font-weight:600}.am{color:var(--amber);font-weight:600}
+.note{font-size:13px;color:var(--muted)}
+.banner{background:var(--card);border:2px solid var(--amber);border-radius:8px;padding:10px 14px;margin:14px 0}
+.conf{display:inline-block;border:1px solid var(--line);border-radius:10px;padding:0 8px;font-size:12px}
+ul.src{font-size:13px;color:var(--muted);word-break:break-all}
+.disc{margin-top:32px;font-size:12px;color:var(--muted);border-top:1px solid var(--line);padding-top:10px}
+</style>
+</head>
+<body>
+<div class="w">
+
+<h1>Alpha Research Brief</h1>
+<p><span class="tag">Close Edition</span> &nbsp; Tuesday, December 1, 2026 &middot; <b>S&amp;P 500 7,404.20 (+0.81%)</b> &middot; Nasdaq Comp. 24,800.05 (+1.31%) &middot; Dow 50,935.33 (+0.22%) &middot; Russell 2000 2,766.36 (+0.55%) &middot; 10-yr ~5.05&ndash;5.06% (+13 bp) &middot; VIX 19.33 (&minus;12.0%) &middot; WTI $86.33 (+4.8%) &middot; Gold $3,636 (&minus;0.8%) &middot; BTC ~$60.1k (+2.1%) <span class="note">(Yahoo Finance closing header; 10-yr 5.062% per TipRanks)</span></p>
+
+<div class="card">
+<p><b>Session summary.</b> Stocks rose for a third straight day, and the S&amp;P 500 broke a three-month losing streak with a strong first session of December. The day's main feature was <b>equities ignoring a rates shock</b>. Strong ISM manufacturing (55.4) and JOLTS (7.7M openings) data pushed the 10-year back above 5% for the first time in about two weeks (+13 bp), and Hormuz shipping attacks lifted oil ~4.8%. Even so, the VIX fell 12% and the Nasdaq gained 1.3%. Leadership was <b>narrow and AI-hardware driven</b>: AMD (~+8%), Broadcom (~+6%), Micron (~+5%), Palantir (~+7%) and Nvidia (+2.7%), plus AI power and optical names (Bloom Energy, Corning, Coherent). Defensives and consumer names (Walmart, Nike, McDonald's), Microsoft and Cardinal Health lagged. The indexes were <b>essentially flat over the last hour</b>: the S&amp;P went from ~7,408 at 3:05 PM to 7,404 at the close, and the Dow from 50,947 to 50,935. There was no late surge and no late fade. After the bell, <b>Marvell fell ~4%</b> despite a beat-and-raise quarter. That is the first test of tonight's AI-semis enthusiasm.</p>
+</div>
+
+<div class="banner note">
+<b>Timing &amp; data notes.</b> This run started at ~4:20 PM ET, after the close. Index levels and NVDA are official closing prints from Yahoo Finance. Closing moves for AMD, AVGO, MU, PLTR and ANT are rounded figures from TipRanks' 4:02 PM wrap. Where no closing quote was found, the table uses the Afternoon Edition's ~3:05 PM snapshot and labels it. <b>Discarded:</b> individual Yahoo quote pages (AMD, CBRS, MU, INTC, OKTA, MDB) served stale cached data from October/November and were not used. Fetches of CNBC's Dec 1 movers blog, Benzinga's wrap and Business Upturn's close article failed. A TipRanks feed headline mentioned an Intel rally on a "Core Series 2" reveal, but this could not be verified for today (search results tie that launch to March 2026), so it is left out.<br>
+<b>WRDS:</b> <code>alpha_wrds_signals.csv</code> has as_of_date 2026-09-17 (75 days old), outside the ~14-day window, so it was not used. This report relies on public research only.<br>
+<b>Disclosure:</b> this brief is written by Claude, an Anthropic model. Anthropic (ANT) rose ~5% today (+30% over three sessions per TipRanks). It is noted for completeness only and is not discussed as a candidate.
+</div>
+
+<h2>1. Day in Review vs. Earlier Calls</h2>
+<p class="note">Tracks calls from today's Pre-Market (~7:30 AM), Open (~10 AM), Midday (~1 PM) and Afternoon (~3 PM) editions through the close.</p>
+<div class="tbl"><table>
+<tr><th>Call (edition)</th><th>Path through the day</th><th>Close / after hours</th><th>Verdict</th></tr>
+<tr><td><b>AMD</b>: cleanest relative strength (Midday #1, Afternoon #1)</td><td class="n">+1.3% pre &rarr; +4&ndash;7% open &rarr; +7.3% midday &rarr; +8.6% at 3 PM</td><td class="n up">~+8% close</td><td><b>Played out.</b> It was the day's standout large-cap chip name and gave back little in the last hour.</td></tr>
+<tr><td><b>NVDA</b>: "legs, but capped" / "past its high" (Pre-Market, Midday)</td><td class="n">+2.8&ndash;5.3% pre &rarr; +4.2% late morning &rarr; +3.0&ndash;3.2%</td><td class="n up">$156.67, +2.70%; AH $156.11 (&minus;0.36%)</td><td><b>Played out as framed.</b> It peaked late morning and drifted lower into the close, lagging AMD by ~5 pts.</td></tr>
+<tr><td><b>MU / AVGO</b>: afternoon semis acceleration (Afternoon #3)</td><td class="n">MU +4.0% &rarr; +6.4%; AVGO +3.4% &rarr; +6.3%</td><td class="n up">MU ~+5%; AVGO ~+6%</td><td><b>Mostly held.</b> AVGO kept its gains. MU gave back ~1&ndash;1.5 pts in the final hour.</td></tr>
+<tr><td><b>MSFT</b>: mega-cap laggard (Midday #2, Afternoon #5)</td><td class="n">&minus;2.5% &rarr; &minus;2.1% to &minus;2.3%</td><td class="n dn">Named among the day's underperformers (TipRanks). No exact close found.</td><td><b>Held.</b> No mean reversion. The software vs. hardware split lasted the whole session.</td></tr>
+<tr><td><b>Bloom Energy (BE)</b>: momentum, fade risk (Open, Midday)</td><td class="n">+5.9&ndash;10.2% pre &rarr; +15&ndash;19% &rarr; ~+17%</td><td class="n up">Top S&amp;P winner. Cboe/The Fly cite +17.0% to +18.1%.</td><td><b>Played out.</b> The expected fade never came.</td></tr>
+<tr><td><b>Cerebras (CBRS) vs. AWS Trainium3SR</b> (Midday #3, Afternoon #2)</td><td class="n">+27% &rarr; +18% after the 1 PM AWS keynote &rarr; +18&ndash;19%</td><td class="n">No reliable close found</td><td><b>Stabilized</b> through 3 PM. Overnight analyst reaction to the AWS chip is still open.</td></tr>
+<tr><td><b>AI power / optical</b> (PWR, GLW, MPWR; Afternoon #4)</td><td class="n">GLW +7.3% &rarr; +9.5%; PWR/MPWR ~+9%</td><td class="n up">GLW and COHR among top winners at the close</td><td><b>Held / accelerated.</b> This became the day's second leg.</td></tr>
+<tr><td><b>Healthcare services</b> (CAH, UHS, HCA; Midday #6)</td><td class="n">&minus;3.3% &rarr; &minus;5.4%</td><td class="n dn">CAH among the day's notable decliners</td><td><b>Held.</b> No bounce.</td></tr>
+<tr><td><b>Macro</b>: "10-yr at 5% caps the rally" (Open)</td><td class="n">S&amp;P 7,396 &rarr; 7,360 after data, then recovered to ~7,404&ndash;7,412</td><td class="n">S&amp;P 7,404 (+0.81%); 10-yr ~5.06%</td><td><b>Reversed.</b> Equities looked past rates all day. The only sign of strain was the Dow fading from +0.44% to +0.22%.</td></tr>
+<tr><td><b>MRVL</b>: the after-hours test for AI semis (Afternoon risk note)</td><td class="n">~+5.5% intraday (CNBC)</td><td class="n dn">Closed $153.67; AH ~$147.95 (&minus;4%)</td><td><b>A risk that materialized.</b> The stock fell after hours despite beating estimates. See Candidate #1.</td></tr>
+</table></div>
+
+<h2>2. Today's Final Movers</h2>
+<p class="note">% vs. Monday's close. "Close" = closing figure from Yahoo or TipRanks; "~3 PM" = Afternoon Edition snapshot (no closing print found). &#9733; = fixed watchlist.</p>
+<div class="tbl"><table>
+<tr><th>Ticker</th><th>Day move</th><th>Volume / note</th></tr>
+<tr class="sec"><td colspan="3">Gainers</td></tr>
+<tr><td>BE (Bloom Energy)</td><td class="n up">~+17&ndash;18% (close)</td><td>Third day of gains on the SpaceX Starbase fuel-cell report; top S&amp;P winner</td></tr>
+<tr><td>GLW (Corning)</td><td class="n up">~+9.5% (~3 PM)</td><td>Among the top winners at the close; optical / AI data-center demand</td></tr>
+<tr><td>PWR / MPWR</td><td class="n up">~+9% each (~3 PM)</td><td>AI power build-out. No company-specific catalyst found.</td></tr>
+<tr><td>AMD &#9733;</td><td class="n up">~+8% (close)</td><td>22M+ shares by 3 PM. New highs in every edition today.</td></tr>
+<tr><td>DDOG (Datadog)</td><td class="n up">~+8.4% (~3 PM)</td><td>A software name rising against the software selloff; among the top winners at the close</td></tr>
+<tr><td>PLTR (Palantir)</td><td class="n up">~+7% (close)</td><td>Rode the AI-software rebound</td></tr>
+<tr><td>AVGO &#9733;</td><td class="n up">~+6% (close)</td><td>GF Securities says it likely won more Google TPU orders. Volume ~half of average.</td></tr>
+<tr><td>MRVL</td><td class="n up">~+5.5% (intraday) &rarr; $153.67 close</td><td class="dn">AH ~&minus;4% after Q3 results</td></tr>
+<tr><td>MU &#9733;</td><td class="n up">~+5% (close)</td><td>Third straight day of gains for memory names. Faded from +6.4% at 3 PM.</td></tr>
+<tr><td>ANT (Anthropic)</td><td class="n up">~+5% (close)</td><td>2nd most active stock intraday. Disclosure only.</td></tr>
+<tr><td>NVDA &#9733;</td><td class="n up">+2.70% ($156.67, close)</td><td>Most active stock (~177M by 3 PM). AH &minus;0.36%.</td></tr>
+<tr><td>META &#9733;</td><td class="n up">~+2.7% (~3 PM)</td><td>$299 Muse Charm AI device went on sale (Bloomberg via Yahoo)</td></tr>
+<tr><td>TSLA &#9733;</td><td class="n up">~+2.0% (~3 PM)</td><td>&mdash;</td></tr>
+<tr><td>GOOGL &#9733;</td><td class="n up">~+1.4% (~3 PM)</td><td>&mdash;</td></tr>
+<tr><td>AMZN &#9733;</td><td class="n up">~+0.5% (~3 PM)</td><td>Turned positive after the AWS Trainium3SR keynote</td></tr>
+<tr class="sec"><td colspan="3">Losers</td></tr>
+<tr><td>CAH (Cardinal Health)</td><td class="n dn">~&minus;5.4% (~3 PM)</td><td>Guided to slower earnings growth; a notable decliner at the close</td></tr>
+<tr><td>ACN (Accenture)</td><td class="n dn">~&minus;5.0% (~3 PM)</td><td>IT-services pressure from AI-disruption fears</td></tr>
+<tr><td>UHS / HCA</td><td class="n dn">~&minus;4.6% / &minus;4.3% (~3 PM)</td><td>Hospital selloff</td></tr>
+<tr><td>MSFT &#9733;</td><td class="n dn">~&minus;2.1% to &minus;2.3% (~3 PM)</td><td>Among the day's underperformers at the close (TipRanks)</td></tr>
+<tr><td>WMT / NKE / MCD</td><td class="n dn">down (close; size not reported)</td><td>Rotation out of defensives and consumer names</td></tr>
+<tr><td>AAPL &#9733;</td><td class="n dn">~&minus;0.8% (~3 PM)</td><td>Apple's trade-secrets suit against OpenAI is in the news</td></tr>
+</table></div>
+<p class="note">No reliable closing quote was found for TSM, ORCL, CRM, ASML, QCOM or INTC. TSM was +4.1% at 12:27 PM.</p>
+
+<h2>3. Alpha Candidates / What to Watch Tomorrow</h2>
+<p class="note">These are worth investigating further, not recommendations. Confidence reflects the quality of the evidence and how clear the setup is, not expected return.</p>
+
+<div class="card">
+<h3>1. Marvell (MRVL): beat-and-raise, but the stock fell ~4% after hours <span class="conf">Confidence: Medium</span></h3>
+<p><b>Full-day move:</b> ~+5.5% intraday (CNBC) into the print, closing at $153.67. After hours it traded around $147.95 (~&minus;4%) at 4:21 PM ET.</p>
+<p><b>Thesis:</b> This is the most important overnight data point for the AI-semis rally. On the numbers, the quarter was clean: record revenue of <b>$3.155B (+52% y/y)</b>, data-center revenue <b>+75%</b>, non-GAAP EPS <b>$1.11</b> (vs. $1.10 est.), and a Q4 guide of <b>$3.9B &plusmn;5%</b> (vs. ~$3.73B est.) with EPS <b>$1.47 &plusmn;$0.09</b> (vs. $1.36). The company also raised its FY2028 outlook above its October Investor Day targets. A ~4% drop after numbers like these suggests <b>expectations ran ahead of the results</b> after today's ~5.5% run-up. Options had implied ~7.6% (TheFly via TipRanks). The release also includes an "update on the Lumentum transaction," which has not been reviewed here and could matter for the reaction. Tomorrow's question is whether MRVL weakness spreads to AVGO, AMD and the custom-ASIC and optical group, or stays contained.</p>
+<p><b>Evidence:</b> TipRanks ("Marvell Stock Slips After Topping Q3 Estimates and Guidance," 4:10 PM ET); search summaries of the company release (FinancialContent/BusinessWire; SEC exhibit 99.1); MLQ ("Marvell guides to $3.9 billion as data center sales jump 75%").</p>
+<p><b>Risks / what could change it:</b> After-hours prices are thin. The conference call, including gross margin (59&ndash;60% guided), custom-silicon pipeline commentary and the Lumentum details, could reverse the move either way. A large customer warrant ($8.1B, per the 10-Q summary) may draw dilution and margin questions.</p>
+</div>
+
+<div class="card">
+<h3>2. AMD (AMD): the day's cleanest staircase, now facing the MRVL read-through <span class="conf">Confidence: Medium</span></h3>
+<p><b>Full-day move:</b> ~+8% (close, TipRanks), up from +1.3% pre-market, with higher highs in every edition.</p>
+<p><b>Thesis:</b> AMD led large-cap AI semis all day and widened its lead over NVDA to ~5 pts. That fits the view of rotation inside AI semis toward names outside the Washington headlines. Benzinga attributed part of the gain to a <b>Waymo multiyear partnership</b> for autonomous-driving compute. That is still single-source in this research and should be treated as a lead. The setup for tomorrow is whether a strong close holds through an after-hours drop in a peer (MRVL). If AMD holds, that would argue the rotation is about the company itself and not just sector beta.</p>
+<p><b>Evidence:</b> TipRanks close wrap (AMD +8%); Afternoon Edition (Investing.com panel $464.76, +8.64%, 22.1M at ~3:05 PM); Benzinga search summary (Waymo deal, +7.5% midday).</p>
+<p><b>Risks:</b> Profit-taking after an 8% day, MRVL spillover, and rates (10-yr ~5.06%). AMD is still well below its 52-week high after November's ~10% tech drawdown, so this is a rebound, not yet a confirmed trend.</p>
+</div>
+
+<div class="card">
+<h3>3. Nvidia (NVDA): steady gain, with Washington risk still ahead <span class="conf">Confidence: Low&ndash;Medium</span></h3>
+<p><b>Full-day move:</b> +2.70% to $156.67 (close). After hours $156.11 (&minus;0.36%).</p>
+<p><b>Thesis:</b> NVDA was the most active stock but peaked by late morning. Two developments to track: (a) Jensen Huang's closed-door House hearing passed without a negative shock, and lawmakers from both parties said they want more detail before Thursday's <b>public hearing</b>. (b) TipRanks cites a <b>Semafor report</b> that President Trump is considering a US government stake in Nvidia, similar to the Intel stake. That report could not be independently found in search and should be treated as unverified. Either item could move the stock more than chip fundamentals over the next 48 hours.</p>
+<p><b>Evidence:</b> Yahoo Finance live blog (close quote; Huang hearing coverage; Rep. Mast "damage assessment" quote); TipRanks close wrap (Semafor reference).</p>
+<p><b>Risks:</b> A government-stake headline cuts both ways: a policy backstop vs. governance and dilution concerns. The Thursday hearing could bring new China-export disclosures. The MRVL reaction is an overnight sector risk.</p>
+</div>
+
+<div class="card">
+<h3>4. Microsoft (MSFT) and seat-based software into Salesforce's report <span class="conf">Confidence: Medium</span></h3>
+<p><b>Full-day move:</b> ~&minus;2.1% to &minus;2.3% at 3 PM. Listed among the day's underperformers at the close.</p>
+<p><b>Thesis:</b> The software vs. hardware split lasted the whole session. MSFT and Accenture fell, while Datadog (+8%) and Palantir (+7%) rose. That points to investors separating <b>AI infrastructure and data software</b> from <b>seat-based apps and IT services</b>, not selling software across the board. <b>Salesforce reports Q3 FY27 after the close Wednesday</b> (5:00 PM ET broadcast) and is the next big read-through. Strong agentic-AI monetization commentary would challenge the "seats are disrupted" narrative, while a soft quarter would reinforce it.</p>
+<p><b>Evidence:</b> TipRanks close wrap (MSFT and DDOG lists); Afternoon Edition (MSFT $475.86&ndash;477.12; catalysts: AWS "Quick" Office apps, EU DMA risk); Salesforce IR date notice (via Finviz/TechIntelPro).</p>
+<p><b>Risks:</b> MSFT is oversold relative to the Nasdaq 100 (~4 pt gap today), which makes a mean-reversion bounce plausible. Okta and MongoDB reported after today's close, but their results were not found in this run and could shift software sentiment before CRM.</p>
+</div>
+
+<div class="card">
+<h3>5. AI power and optical (BE, GLW, COHR, PWR, MPWR): the second leg held <span class="conf">Confidence: Low&ndash;Medium</span></h3>
+<p><b>Full-day move:</b> BE ~+17&ndash;18%; GLW and COHR among the top winners at the close; PWR and MPWR ~+9% at 3 PM.</p>
+<p><b>Thesis:</b> Today's AI rally spread from chips into <b>physical capacity</b>: power, grid and optical interconnect. Bloom Energy's third day of gains (SpaceX Starbase fuel cells) and Hut 8's $7.2B AI data-center lease (built on ~200 MW of already-energized capacity) are the concrete catalysts. Corning and Coherent point to demand for optical interconnect. Marvell's results are a direct read-through for the optical/interconnect group tonight, especially the Lumentum transaction update.</p>
+<p><b>Evidence:</b> TipRanks close wrap (winners list; The Fly: BE +17.0% / options data at +18.09%); Afternoon Edition (Investing.com gainers panel; Kalkine on PWR's $63.7B record backlog; STL.News on the Hut 8 lease).</p>
+<p><b>Risks:</b> There was no company-specific news for PWR or MPWR, so much of this is beta to the AI trade. A 5%+ 10-year raises financing costs for capital-heavy data-center builds. BE is up sharply over three days and is prone to sharp reversals.</p>
+</div>
+
+<div class="card">
+<h3>6. Macro: 10-year above 5% heading into a heavy data week and a likely Fed hike <span class="conf">Confidence: Medium (as context)</span></h3>
+<p><b>Thesis:</b> The 10-year closed ~5.06% (+13 bp), the 30-year ~5.41%, and futures price ~95&ndash;96% odds of a <b>25 bp hike on Dec 9</b> (~68% for another in January, per 24/7 Wall St.). Equities have looked past this for three days. The next tests come quickly: <b>ADP Wednesday</b> (~75&ndash;86K expected), <b>ISM services and jobless claims Thursday</b>, and <b>November payrolls Friday</b> (consensus ~90K, unemployment 4.1%). Apollo's Torsten Sl&oslash;k argues the FOMC is "about to make a big mistake," which sets up a debate that will matter if data soften. ISM prices paid eased to 70.2 from 75.2, which offers a small dovish offset.</p>
+<p><b>Evidence:</b> Yahoo Finance live blog (yields, ISM details, JOLTS, Sl&oslash;k); XTB, FinancialJuice and Investing.com week-ahead calendars (search summaries); Afternoon Edition (CME/Kalshi odds via MarketIntelLabs).</p>
+<p><b>Risks:</b> A strong ADP or payrolls print could raise the odds of a 50 bp hike (~11% per one search summary) and test the "rates don't matter" rally. Oil (+4.8% on Hormuz attacks) adds inflation risk.</p>
+</div>
+
+<h2>4. Tomorrow's Calendar</h2>
+<div class="tbl"><table>
+<tr><th>When (ET)</th><th>Event</th><th>Why it matters</th></tr>
+<tr class="sec"><td colspan="3">After today's close (Tue, Dec 1)</td></tr>
+<tr><td class="n">Reported</td><td><b>Marvell (MRVL)</b> Q3 FY27: rev $3.155B, EPS $1.11, Q4 guide $3.9B; stock ~&minus;4% AH</td><td>Read-through for AI custom silicon, optical and AVGO/AMD</td></tr>
+<tr><td class="n">Reported</td><td><b>NetApp (NTAP)</b>: EPS $2.84 vs. $2.61 est., rev ~$2.3B, FY guide raised; shares ~&minus;1.2% AH (TokenPost)</td><td>AI storage demand</td></tr>
+<tr><td class="n">Reported</td><td><b>Okta (OKTA)</b>, <b>MongoDB (MDB)</b>: results not found in this run (consensus: OKTA ~$0.93 / ~$816M; MDB ~$1.61 / ~$762M)</td><td>Software read-through ahead of CRM</td></tr>
+<tr class="sec"><td colspan="3">Wednesday, Dec 2</td></tr>
+<tr><td class="n">8:15 AM</td><td>ADP private payrolls (Nov), ~75&ndash;86K expected</td><td>First labor read of the week before Friday's payrolls</td></tr>
+<tr><td class="n">After close (5:00 PM call)</td><td><b>Salesforce (CRM)</b> Q3 FY27</td><td>Key test of the seat-based software / agentic-AI debate (MSFT, ACN, NOW)</td></tr>
+<tr><td class="n">All day</td><td>AWS re:Invent continues; NVDA event in DC continues</td><td>More custom-silicon and agent announcements are possible</td></tr>
+<tr class="sec"><td colspan="3">Rest of the week</td></tr>
+<tr><td class="n">Thu, Dec 3</td><td>ISM services (~54.5 expected), jobless claims (~188&ndash;193K); <b>Jensen Huang public hearing</b></td><td>Services inflation; NVDA headline risk</td></tr>
+<tr><td class="n">Fri, Dec 4</td><td><b>November nonfarm payrolls</b> (~90K, UR 4.1%)</td><td>Last big labor print before the FOMC</td></tr>
+<tr><td class="n">Dec 8&ndash;9</td><td><b>FOMC</b> (~95&ndash;96% odds of a 25 bp hike); Fed in pre-meeting blackout</td><td>No Fed speakers until the decision</td></tr>
+</table></div>
+<p class="note">No company-confirmed list of Wednesday pre-market earnings was found. Check a live earnings calendar before the open.</p>
+
+<h2>5. WRDS Quant Signals</h2>
+<p>Not used. <code>alpha_wrds_signals.csv</code> has as_of_date <b>2026-09-17</b> (75 days old), outside the ~14-day freshness window. A fresh WRDS export would restore the momentum (21d/63d), volume-ratio and earnings-surprise factors for the watchlist.</p>
+
+<h2>6. Sources</h2>
+<ul class="src">
+<li>C:\Users\phc220001\OneDrive\alpha\alpha_report_2026-12-01_premarket.html, _open.html, _midday.html, _afternoon.html (earlier editions today)</li>
+<li>C:\Users\phc220001\OneDrive\alpha\alpha_wrds_signals.csv (checked; stale)</li>
+<li>https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-jensen-huang-151344304.html (closing index header, NVDA close/AH, live blog)</li>
+<li>https://www.tipranks.com/news/markets-gets-off-to-strong-start-in-december-as-tech-stocks-rebound (close wrap: movers, 10-yr 5.062%, Semafor/NVDA reference)</li>
+<li>https://www.tipranks.com/news/marvell-stock-slips-after-topping-q3-estimates-and-guidance (MRVL results and guide)</li>
+<li>https://www.financialcontent.com/article/bizwire-2026-12-1-marvell-technology-inc-reports-third-quarter-of-fiscal-year-2027-financial-results-and-provides-update-on-lumentum-transaction (search summary)</li>
+<li>https://www.sec.gov/Archives/edgar/data/1835632/000110465926133339/tm2630963d1_ex99-1.htm (search summary)</li>
+<li>https://mlq.ai/news/marvell-guides-to-39-billion-as-data-center-sales-jump-75/ (search summary; fetch failed)</li>
+<li>https://wiseek.ai/ticker/mrvl/marvell-10-q-details-record-q3-fy2027-revenue-of-3-155b-diluted-eps-of-0-75-and-8-1b-customer-warrant-000183563226000034/ (search summary)</li>
+<li>https://www.tokenpost.com/news/business/66362 (NetApp AH; search summary)</li>
+<li>https://www.benzinga.com/markets/equities/26/12/63760491/stock-market-today-nvidia-bloom-energy-spacex-oil-yields (search summary; fetch failed)</li>
+<li>https://cnbc.com/2026/12/01/stocks-moving-the-most-today-live-updates.html (search summary; fetch failed)</li>
+<li>https://www.xtb.com/int/market-analysis/news-and-research/economic-calendar-what-to-expect-this-week-30-11-2026 (search summary)</li>
+<li>https://features.financialjuice.com/2026/11/30/week-ahead-economic-indicators-30th-november-4th-december-us/ (search summary)</li>
+<li>https://finviz.com/news/420648/salesforce-announces-date-of-third-quarter-fiscal-2027-earnings-release-and-webcast (search summary)</li>
+<li>https://www.fxleaders.com/news/2026/12/01/forex-signals-dec-1-marvell-okta-and-netapp-earnings-preview-on-tuesday/ (search summary)</li>
+<li>Yahoo quote pages for AMD, CBRS, OKTA, MDB, INTC, MU (fetched; stale cached data, discarded)</li>
+<li>Earlier-edition sources carried forward: Investing.com Cerebras/AWS article and panels; Motley Fool on Broadcom; STL.News 2:30 PM update; MarketIntelLabs; 24/7 Wall St.; Kalkine; GuruFocus</li>
+</ul>
+
+<div class="disc">This report is generated automatically for informational and research purposes only. It is not personalized investment advice, and nothing here should be interpreted as a recommendation to buy or sell any security. Do your own due diligence and consult a licensed financial advisor before making investment decisions.</div>
+
+</div>
+</body>
+</html>
