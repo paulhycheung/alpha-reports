@@ -1,6 +1,11 @@
 [
   {
     "date": "2026-12-03",
+    "session": "open",
+    "filename": "alpha_report_2026-12-03_open.html"
+  },
+  {
+    "date": "2026-12-03",
     "session": "premarket",
     "filename": "alpha_report_2026-12-03_premarket.html"
   },
