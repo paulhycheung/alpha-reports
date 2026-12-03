@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alpha Report 2026-12-03 – Close Edition</title>
+<style>
+:root{--bg:#f5f6f8;--fg:#1c2330;--card:#fff;--line:#d5d9e0;--th:#e8ebf0;--muted:#555;--dn:#b3261e;--up:#1b7a3d;--tag:#1c2330;--tagfg:#fff;--amber:#8a5a00}
+@media (prefers-color-scheme:dark){:root{--bg:#14171c;--fg:#e4e7ec;--card:#1d2128;--line:#343a44;--th:#262b33;--muted:#a7adb7;--dn:#ff8a80;--up:#7fd99a;--tag:#e4e7ec;--tagfg:#14171c;--amber:#f2c46b}}
+body{font-family:Segoe UI,Arial,sans-serif;background:var(--bg);color:var(--fg);margin:0;padding:24px 16px;line-height:1.5}
+.w{max-width:960px;margin:0 auto}
+h1{margin:0 0 4px}h2{border-bottom:2px solid var(--fg);padding-bottom:4px;margin-top:32px}h3{margin:20px 0 6px;font-size:16px}
+.tag{display:inline-block;background:var(--tag);color:var(--tagfg);padding:2px 10px;border-radius:12px;font-size:13px}
+.tbl{overflow-x:auto}
+table{border-collapse:collapse;width:100%;background:var(--card);font-size:14px}
+th,td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top}th{background:var(--th)}
+td.n{white-space:nowrap}
+tr.sec td{background:var(--th);font-weight:600}
+.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px 16px;margin:12px 0}
+.dn{color:var(--dn);font-weight:600}.up{color:var(--up);font-weight:600}.am{color:var(--amber);font-weight:600}
+.note{font-size:13px;color:var(--muted)}
+.banner{background:var(--card);border:2px solid var(--amber);border-radius:8px;padding:10px 14px;margin:14px 0}
+.conf{display:inline-block;border:1px solid var(--line);border-radius:10px;padding:0 8px;font-size:12px}
+ul.src{font-size:13px;color:var(--muted);word-break:break-all}
+.disc{margin-top:32px;font-size:12px;color:var(--muted);border-top:1px solid var(--line);padding-top:10px}
+</style>
+</head>
+<body>
+<div class="w">
+
+<h1>Alpha Research Brief</h1>
+<span class="tag">Close Edition</span>&nbsp; <strong>Thursday, December 3, 2026</strong>
+<p class="note">S&amp;P 500 <span class="dn">−0.05%</span> (7,397.70) · Dow <span class="dn">−0.25%</span> (51,130.75) · Nasdaq Comp. <span class="up">+0.2–0.3%</span> (24,740.44) · Russell 2000 ~−0.15% (3:37 PM) · VIX ~18.7 · 10-yr ~5.08% · Gold ~+2.6% (~$3,774) · WTI ~−3.1% (~$84.3) · BTC ~$52.2k (<span class="dn">−12.5%</span>)</p>
+
+<div class="card">
+<p><strong>The index tape went nowhere, but underneath was one of the sharpest rotation days of the year.</strong> Stocks opened lower (S&amp;P −0.60% at the open) after Wednesday night's NSA call to move "immediately" to post-quantum cryptography. They clawed back to roughly flat by midday and held there into the bell. The S&amp;P 500 finished essentially unchanged, the Dow slipped about a quarter-point and the Nasdaq eked out a small gain. Beneath the surface, money moved in three clear directions:</p>
+<ul>
+<li><strong>Into security and quantum names:</strong> NET, PANW, ZS and CRWD were up 14–15% at 3:01 PM. Quantum stocks rose 12–56%.</li>
+<li><strong>Into chips other than Nvidia:</strong> AMD finished roughly +7%.</li>
+<li><strong>Out of crypto:</strong> MSTR was −17%, COIN −11% and bitcoin −12–13%, at a two-year low.</li>
+</ul>
+<p>Nvidia finished about −1% after a hostile Senate Banking hearing. Megacaps (AAPL, MSFT, META, AMZN) lagged all session. Jobless claims fell to 181k, ISM Services beat (55.8), and a 25 bp Fed hike on Dec 9 is largely priced in. <strong>Tone:</strong> rotation, not risk-off. VIX eased from the morning spike near 21.6 to ~18.7.</p>
+</div>
+
+<div class="banner note">
+<strong>About this run.</strong> Generated automatically. The run started at ~4:20 PM ET, after the 4:00 PM close, so it includes some after-hours earnings.
+<ul>
+<li><strong>Index closes</strong> come from a Business Upturn close report, seen via a search summary only (the page fetch failed). They are consistent with Yahoo Finance's 3:37 PM quote strip (S&amp;P +0.01%, Dow −0.24%, Nasdaq +0.31%).</li>
+<li><strong>Stock-level moves</strong> are mostly late-session snapshots (StockTitan at 3:01 PM, Yahoo at 3:37 PM, a 24/7 Wall St. quote widget at an unstated late time), not verified official closes. Each is labeled with its time where known.</li>
+<li><strong>WRDS signals were not used.</strong> The only file, <code>alpha_wrds_signals.csv</code>, has as_of_date 2026-09-17. That is 77 days old and outside the ~14-day window, so this brief uses public research only.</li>
+<li><strong>Not found at time of writing:</strong> the Tesla annual-meeting outcome (started 4:00 PM ET), Veeva and Samsara results, and SentinelOne's after-hours price reaction.</li>
+</ul>
+</div>
+
+<h2>1. Day in Review vs. Earlier Calls</h2>
+<p class="note">Tracks names flagged in today's pre-market, open, midday and afternoon briefs. All moves are vs. Wednesday's close. ★ = fixed watchlist.</p>
+<div class="tbl"><table>
+<tr><th>Name(s)</th><th>Path through the day</th><th>Late / close</th><th>Verdict</th></tr>
+<tr><td>Cybersecurity (NET, PANW, ZS, CRWD)</td><td>Pre +5–9% → open +10.6–13.5% → midday PANW +15.7% → afternoon PANW +16.1%</td><td class="n">NET +15.4%, PANW +15.3%, ZS +14.6%, CRWD +14.0% (3:01)</td><td><span class="up">Played out.</span> The group never faded across five checkpoints. SentinelOne beat and raised after the bell.</td></tr>
+<tr><td>★ AMD</td><td>Lower pre-market → +4% open → +6% (1:19)</td><td class="n">~+7.1% ($490.43, late widget)</td><td><span class="up">Played out and accelerated.</span> It was the clearest "non-Washington AI chip" winner.</td></tr>
+<tr><td>★ NVDA</td><td>−3.6–4% pre → −3.3% (9:33) → ~flat/+0.2% midday → −0.9% (3:08)</td><td class="n">−0.8% to −1.4% (late snapshots)</td><td><span class="am">Partly reversed.</span> It filled most of the gap, then gave back about a point as post-hearing coverage turned hostile.</td></tr>
+<tr><td>★ CRM</td><td>−8.8–10.7% pre → −11.3% (9:50) → −9.2% → −7.0% (3:08)</td><td class="n">~−7% (no verified close)</td><td><span class="up">The open's "extending" call was wrong.</span> The 9:50 low held and the stock recovered ~4 points.</td></tr>
+<tr><td>Crypto (MSTR, COIN, CRCL, BTC)</td><td>MSTR −14–16% pre → −15% open → −16% midday; BTC broke its realized price in the afternoon</td><td class="n">MSTR −17.2%, COIN −10.8%, CRCL −10.2%, IBIT −13.9% (3:01)</td><td><span class="dn">The bearish branch played out.</span> There was no relief rally, and the stocks closed near their lows.</td></tr>
+<tr><td>★ TSLA</td><td>Merger report (CNBC, midday) → +0.8% (3:08)</td><td class="n">Outcome of the 4 PM meeting not yet found</td><td><span class="am">Pending</span> the after-hours event.</td></tr>
+<tr><td>Megacap lag (★ AAPL, MSFT, META, AMZN)</td><td>−1.0% to −2.2% from midday on</td><td class="n">No close-level quotes verified</td><td><span class="am">Persisted.</span> A breadth warning: the Nasdaq rose while its largest names fell.</td></tr>
+<tr><td>SNOW</td><td>+4.6–8.2% pre → +6% → −4.2% (1:01)</td><td class="n">n/a</td><td><span class="dn">Reversed.</span> The beat-and-raise was sold to fund the security and semis trades.</td></tr>
+<tr><td>AI (C3.ai)</td><td>−18.7% pre → −26.7% midday → −30% (3:08)</td><td class="n">−33.3% (3:01)</td><td><span class="dn">The selling extended</span> after the company withdrew its FY27 guidance.</td></tr>
+</table></div>
+
+<h2>2. Today's Final Movers</h2>
+<p class="note">Latest available capture for each name; the time is noted. Volume notes are qualitative, because no current most-active table could be reached.</p>
+<div class="tbl"><table>
+<tr><th>Ticker</th><th>Move</th><th>Volume / note</th></tr>
+<tr class="sec"><td colspan="3">Gainers</td></tr>
+<tr><td>ARQQ (Arqit)</td><td class="n up">+56.1% (3:01)</td><td>Small-cap post-quantum security. Very heavy relative volume.</td></tr>
+<tr><td>NTSK (Netskope)</td><td class="n up">+29.1% (3:01)</td><td>Q3 revenue $233.3M (+27%), above guidance on every metric, plus the security tailwind.</td></tr>
+<tr><td>QNT / IONQ / RGTI / QBTS</td><td class="n up">+28.0% / +20.4% / +15.7% / +12.5%</td><td>Quantum-computing basket rallied on the encryption headlines.</td></tr>
+<tr><td>LAES (SEALSQ)</td><td class="n up">+26.5% (3:01)</td><td>Announced QS7001 post-quantum chip evaluation kits, citing the NSA advisory.</td></tr>
+<tr><td>SAIL / RBRK</td><td class="n up">+18.7% / +17.4% (3:01)</td><td>Identity and data security joined the cyber move.</td></tr>
+<tr><td>SAIC</td><td class="n up">+16.1% (3:01)</td><td>Q3 FY27 beat, guidance raised.</td></tr>
+<tr><td>BIIB (Biogen)</td><td class="n up">+15.6% (3:01)</td><td>Phase 3 AMETHYST (cutaneous lupus) met its endpoints. The systemic lupus studies missed.</td></tr>
+<tr><td>NET / PANW / ZS / CRWD</td><td class="n up">+15.4% / +15.3% / +14.6% / +14.0%</td><td>Signers and beneficiaries of the post-quantum push. Very heavy volume all day.</td></tr>
+<tr><td>★ AMD</td><td class="n up">~+7.1% ($490.43)</td><td>Leader of the chip rotation. Up 122% year to date (24/7 Wall St.).</td></tr>
+<tr><td>★ TSM</td><td class="n up">~+1.4% ($375.74)</td><td>Ahead of Friday's TSMC Arizona groundbreaking with President Trump.</td></tr>
+<tr><td>★ AVGO</td><td class="n up">~+1.1% ($344.08)</td><td>Reports Dec 9, Fed decision day.</td></tr>
+<tr class="sec"><td colspan="3">Losers</td></tr>
+<tr><td>AI (C3.ai)</td><td class="n dn">−33.3% (3:01)</td><td>Withdrew its full-year FY27 guidance.</td></tr>
+<tr><td>VSXY (Victoria's Secret)</td><td class="n dn">−27.6% (3:01)</td><td>Q3 results. Winding down Adore Me, despite raising its sales guidance.</td></tr>
+<tr><td>BLBD (Blue Bird)</td><td class="n dn">−26.2% (3:01)</td><td>Called FY27 "an investment year."</td></tr>
+<tr><td>CSIQ (Canadian Solar)</td><td class="n dn">−19.4% (3:01)</td><td>$321M Q3 loss and a going-concern-style warning at Recurrent Energy.</td></tr>
+<tr><td>MSTR (Strategy)</td><td class="n dn">−17.2% (3:01)</td><td>Bitcoin is ~30% below its average purchase cost (CNBC via StockTitan).</td></tr>
+<tr><td>DXCM (Dexcom)</td><td class="n dn">~−15.9% (late widget)</td><td>No driver confirmed. Low confidence.</td></tr>
+<tr><td>PHR / HRL</td><td class="n dn">−14.3% / −12.1% (3:01)</td><td>Phreesia narrowed its outlook. Hormel guided FY27 soft.</td></tr>
+<tr><td>COIN / CRCL / IBIT</td><td class="n dn">−10.8% / −10.2% / −13.9% (3:01)</td><td>Crypto complex at two-year lows.</td></tr>
+<tr><td>★ CRM</td><td class="n dn">~−7% (3:08)</td><td>Soft Q4 guide. Recovered from −11.3%.</td></tr>
+<tr><td>★ META / MSFT / AAPL / AMZN</td><td class="n dn">−2.2% / −1.8% / −1.3% / −1.0% (3:08)</td><td>Megacap lag. All four signed the PQC statement.</td></tr>
+<tr><td>★ NVDA</td><td class="n dn">−0.8% to −1.4%</td><td>Senate hearing. $149.59 at 3:37 (Yahoo); $150.57 on a late widget.</td></tr>
+<tr class="sec"><td colspan="3">After hours (reported after 4:00 PM)</td></tr>
+<tr><td>DOCU (DocuSign)</td><td class="n up">~+4.3% AH (~$80)</td><td>Closed $76.72, down >4% on the day. EPS $1.25 vs $1.18 expected, revenue ~$897M, FY27 guidance raised.</td></tr>
+<tr><td>S (SentinelOne)</td><td class="n">AH n/a</td><td>Revenue $314.7M (+22%) vs ~$310M expected. Non-GAAP EPS $0.11 vs ~$0.09. ARR $1.276B (+21%). FY27 guidance raised.</td></tr>
+</table></div>
+<p class="note">Not verified: ★ GOOGL, ORCL, ASML, MU, QCOM. ★ INTC is conflicting: +4% at 1:19 (Yahoo) but −3.26% ($60.50) on a quote widget of unknown timing, so it is treated as unverified.</p>
+
+<h2>3. Alpha Candidates / What to Watch Tomorrow</h2>
+<p class="note">These are worth investigating further, not recommendations to buy or sell. Confidence describes the quality of the evidence and the catalyst, not a price forecast.</p>
+
+<div class="card">
+<h3>1. Cybersecurity, second day (PANW, NET, CRWD, ZS, plus S after hours) — NET +15.4%, PANW +15.3%, CRWD +14.0% at 3:01 PM <span class="conf">Confidence: Medium</span></h3>
+<p><strong>Thesis:</strong> the group held its gains through all five checkpoints today, which looks more like institutions reallocating than a one-day spike. The key question for Friday is whether day two follows through or gets profit-taking. SentinelOne gives the first fundamental read after the move. It beat (revenue $314.7M vs ~$310M, non-GAAP EPS $0.11 vs ~$0.09), posted record Q3 net new ARR and a record 14% operating margin, and raised its FY27 outlook. Options had priced roughly a ±12.6% move (Finexus). Listen for whether management describes the NSA advisory showing up in pipelines.</p>
+<p><strong>Evidence:</strong></p>
+<ul>
+<li>StockTitan 3:01 PM table.</li>
+<li>Yahoo live blog: CRWD, PANW and NET each up more than 12% early.</li>
+<li>SentinelOne Q3 FY27 release (BusinessWire): Q4 revenue guide $326M, FY27 $1.209B.</li>
+<li>This is the group's second +10% day in four sessions (Nov 30).</li>
+</ul>
+<p><strong>Risks:</strong></p>
+<ul>
+<li>A crowded, gap-driven trade. Two big up-days in a week tends to invite profit-taking.</li>
+<li>Insider selling (a PANW director sold ~$37.8M on Dec 1).</li>
+<li>A clarifying NSA/CISA statement that lowers the urgency.</li>
+<li>S's after-hours reaction was not yet known when this was written.</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>2. Chips outside Nvidia (★ AMD, ★ TSM, ★ AVGO) — AMD ~+7.1%, TSM ~+1.4%, AVGO ~+1.1% <span class="conf">Confidence: Medium</span></h3>
+<p><strong>Thesis:</strong> the market spent the day separating AI-hardware demand from Nvidia's specific Washington risk. AMD rose at every checkpoint: lower pre-market, +4% at the open, +6% early afternoon, ~+7% late. Friday adds a direct catalyst. President Trump is scheduled to speak at the groundbreaking for TSMC Arizona's Phase 5 in Phoenix, and it is unclear whether Huang will attend. A friendly White House chip event could support the whole group.</p>
+<p><strong>Evidence:</strong></p>
+<ul>
+<li>24/7 Wall St.: AMD Q3 data-center revenue +97% to $8.55B; Q4 guide ~$17B.</li>
+<li>Reuters (via the afternoon brief): SOX +3.84% at 12:26.</li>
+<li>Fox Business / AP / TrendForce: Dec 4 Phoenix groundbreaking.</li>
+</ul>
+<p><strong>Risks:</strong></p>
+<ul>
+<li>AMD is a crowded winner after a 122% YTD run.</li>
+<li>Any widening of export-control scrutiny to all chips would hit AMD too. Roic notes Commerce licenses covered both Nvidia and AMD chips.</li>
+<li>Friday's payrolls and the Dec 9 hike are high-beta risks with the 10-year near 5.08%.</li>
+<li>Late quotes come from a widget of uncertain timing.</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>3. ★ NVIDIA (NVDA) — roughly −0.8% to −1.4% (≈$149.6–150.6) <span class="conf">Confidence: Low–Medium</span></h3>
+<p><strong>Thesis:</strong> the market absorbed a damaging hearing better than expected, but follow-up headlines will set the next move. Huang acknowledged for the first time that "computers are being smuggled with our chips in them." Sen. Warren said he "lied to the public and … to his investors," and Chairman Scott questioned his loyalty. Even so, the stock recovered most of a 3.5–4% pre-market loss. That suggests much of the political risk was already priced in after a ~38% fall from its October record ($243.37).</p>
+<p>Next catalysts:</p>
+<ul>
+<li>Whether Huang appears with Trump in Phoenix on Friday.</li>
+<li>Commerce Secretary Lutnick's Senate testimony on Dec 17.</li>
+<li>Any DOJ or SEC follow-up.</li>
+</ul>
+<p><strong>Evidence:</strong> Yahoo live blog ($149.59, −1.41% at 3:37). Roic ("whipsaw" from −3.5% pre-market to +0.2%, then back into the red). The Korea Times / CNBC hearing recaps.</p>
+<p><strong>Risks:</strong></p>
+<ul>
+<li>A formal referral or new subpoena headline overnight.</li>
+<li>Tighter H200 licensing from Congress.</li>
+<li>The governance overhang: Huang's resignation and reinstatement, and the affair disclosure.</li>
+<li>On the other side, a visible Trump–Huang appearance could set off a squeeze.</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>4. Crypto complex (MSTR, COIN, CRCL, IBIT; BTC ~$52k) — MSTR −17.2%, COIN −10.8% at 3:01 <span class="conf">Confidence: Medium</span></h3>
+<p><strong>Thesis:</strong> the stocks closed near their lows with no relief, so overnight bitcoin price action decides Friday's open. Bitcoin broke its realized price (on-chain cost basis) and hit a two-year low below $51k. Strategy is now roughly 30% underwater on its average cost and was recently removed from MSCI indexes (Roic). The market is starting to separate tokens by quantum-resistance roadmap: Zcash rose as much as 16%, and Solana set a March 31, 2027 date for a post-quantum network upgrade.</p>
+<p><strong>Evidence:</strong> StockTitan 3:01 PM table. Yahoo (BTC −12.5% at 3:37; crypto market cap down ~$170B). CoinShares' Butterfill to CNBC: "today's selling is being driven in significant part by fears around cryptographic security."</p>
+<p><strong>Risks:</strong></p>
+<ul>
+<li>Crypto trades 24/7, so the overnight bitcoin move is the swing factor.</li>
+<li>A credible statement that ECDSA is not affected could spark a sharp relief rally. US officials already say there is "no immediate and widespread threat."</li>
+<li>A long stay below realized price has historically marked drawn-out bear phases.</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>5. ★ Tesla (TSLA) — +0.8% into the close; annual meeting at 4:00 PM ET <span class="conf">Confidence: Medium (on the catalyst; direction unclear)</span></h3>
+<p><strong>Thesis:</strong> this is the watchlist name with the most event risk after the close. CNBC's Faber reported that Tesla and SpaceX are in "heated negotiations" and aiming to announce a merger before Christmas, which would be a ~$3.5–3.6T combination. Denholm's re-election is the one contested vote: ISS and Glass Lewis recommended against her, and she sits on the three-member merger committee. Per one report, Denholm told shareholders "we have not yet reached an agreement, and we cannot guarantee that we will." The merger is not on the ballot.</p>
+<p><strong>Evidence:</strong> Reuters via The Star; CNBC; Yahoo live blog. TSLA is up ~14% since Musk confirmed the talks.</p>
+<p><strong>Risks:</strong></p>
+<ul>
+<li>The vote results and Musk's comments arrive after hours and were not available when this was written.</li>
+<li>An exchange ratio seen as unfavorable to Tesla holders, a weak Denholm vote, or comments signaling delay could weigh.</li>
+<li>The report relies on unnamed sources.</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>6. DocuSign (DOCU) — closed $76.72 (down >4% on the day), ~+4.3% after hours to ~$80 <span class="conf">Confidence: Low–Medium</span></h3>
+<p><strong>Thesis:</strong> a software name the market may treat as a winner from AI agents rather than a victim. Today's split (CRM recovering, SNOW reversing, C3.ai collapsing) shows the market sorting software names by quality. DocuSign posted:</p>
+<ul>
+<li>An EPS beat: $1.25 vs $1.18.</li>
+<li>Its AI contract platform (IAM) rising to 17.4% of ARR, with a 19–20% target by year-end.</li>
+<li>A raised FY27 outlook (~$3.51B revenue).</li>
+<li>An SAP Solution Extensions deal.</li>
+</ul>
+<p><strong>Evidence:</strong> Finexus earnings write-up (posted 4:15 PM ET). Treat its figures cautiously: it calls revenue a "miss" while listing $896.9M against an $889.0M estimate, which is internally inconsistent. Verify against the company's 8-K.</p>
+<p><strong>Risks:</strong></p>
+<ul>
+<li>After-hours moves on modest beats often fade by the next open.</li>
+<li>Insiders sold $26.3M over 12 months.</li>
+<li>Pressure on enterprise software budgets.</li>
+<li>The source quality is low, as noted above.</li>
+</ul>
+</div>
+
+<h2>4. Tomorrow's Calendar — Friday, December 4</h2>
+<div class="tbl"><table>
+<tr><th>Time (ET)</th><th>Event</th><th>Notes</th></tr>
+<tr><td class="n">Tonight (after close)</td><td>Earnings: SentinelOne (S), DocuSign (DOCU), Veeva (VEEV), Samsara (IOT)</td><td>S beat and raised. DOCU beat and raised (~+4% AH). VEEV and IOT results were not found when this was written. The IOT consensus was ~$0.19 EPS on ~$515M revenue (Investing.com preview).</td></tr>
+<tr><td class="n">Tonight</td><td>Tesla annual meeting (Austin), 4:00 PM ET</td><td>Board votes (Musk, Denholm, Straubel) and the advisory say-on-pay vote. Merger questions expected.</td></tr>
+<tr><td class="n">8:30 AM</td><td>November Employment Situation (BLS)</td><td>Continuum Economics forecasts +95k payrolls (October +165k), unemployment 4.1% and AHE +0.2% m/m (2.9% y/y). Context: jobless claims fell to 181k today, the lowest since 1969 (Roic), while Challenger cuts rose to >75k. This is the last major data point before the Fed.</td></tr>
+<tr><td class="n">Daytime (time TBD)</td><td>President Trump at the TSMC Arizona Phase 5 groundbreaking, Phoenix</td><td>Whether Jensen Huang attends is unconfirmed. Watch ★ TSM, NVDA, AMD and INTC.</td></tr>
+<tr><td class="n">Dec 8–9</td><td>FOMC meeting</td><td>A 25 bp hike from a 4.00% upper bound is largely priced in. Fed speakers are in blackout. ★ AVGO reports Dec 9.</td></tr>
+<tr><td class="n">Dec 17</td><td>Commerce Sec. Lutnick Senate testimony</td><td>The next Washington event for chip export policy.</td></tr>
+</table></div>
+
+<h2>5. WRDS Quant Signals</h2>
+<p class="note">Not used. The only file, <code>alpha_wrds_signals.csv</code>, is dated <strong>2026-09-17</strong>, 77 days old and outside the ~14-day freshness window, so no table is shown. A refreshed export would let the next run compare today's rotation with momentum and earnings-surprise factors.</p>
+
+<h2>6. Sources</h2>
+<ul class="src">
+<li>Earlier briefs today (local): alpha_report_2026-12-03_premarket / _open / _midday / _afternoon.html</li>
+<li>https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html</li>
+<li>https://www.stocktitan.net/articles/stock-market-today-live-december-3-2026</li>
+<li>https://businessupturn.com/usa/money/us-markets/us-stocks-end-mixed-on-thursday-as-tech-provides-modest-offset/ (search summary only; fetch failed)</li>
+<li>https://247wallst.com/investing/2026/12/03/amd-rises-6-intel-advances-4-as-chip-traders-pick-winners-nvidia-dips-as-jensen-huang-faces-senate-hearing/</li>
+<li>https://www.roic.ai/news/nvidia-shares-whipsaw-as-ceo-faces-senate-grilling-over-china-chip-sales-12-03-2026</li>
+<li>https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html (search summary)</li>
+<li>https://www.koreatimes.co.kr/world/20261204/takeaways-from-nvidia-ceo-jensen-huangs-grilling-by-us-senators (search summary)</li>
+<li>https://unusualwhales.com/news/warren-huang-lied-public-investors-senate (search summary)</li>
+<li>https://www.financialcontent.com/article/bizwire-2026-12-3-sentinelone-announces-third-quarter-fiscal-year-2027-financial-results</li>
+<li>https://api.finexus.net/api/news/earnings/132427/html (SentinelOne preview)</li>
+<li>https://api.finexus.net/api/news/earnings/132582/html (DocuSign results)</li>
+<li>https://www.thestar.com.my/tech/tech-news/2026/12/04/tesla-shareholders-set-to-meet-as-spacex-merger-talks-loom (Reuters)</li>
+<li>https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html (search summary)</li>
+<li>https://electrek.co/2026/12/02/tesla-tsla-annual-meeting-denholm-iss-glass-lewis-spacex-merger/ (search summary)</li>
+<li>https://continuumeconomics.com/a/13d43c4f/preview-due-december-4-us-november-employment-non-farm-payrolls-slower-but-far-from-weak</li>
+<li>https://foxbusiness.com/politics/trump-break-ground-massive-arizona-chip-plant-expansion-expected-support-21000-jobs (search summary)</li>
+<li>https://trendforce.com/news/2026/11/26/news-trump-to-join-tsmcs-arizona-expansion-ceremony-jensen-huangs-possible-visit-fab-plans-in-focus (search summary)</li>
+<li>https://ca.investing.com/news/stock-market-news/samsara-earnings-on-deck-can-enterprise-momentum-sustain-30-growth-93CH-4993700 (search summary)</li>
+<li>https://finviz.com/news/422121/veeva-to-release-fiscal-2027-third-quarter-results-on-december-3-2026 (search summary)</li>
+</ul>
+
+<div class="disc">This report is generated automatically for informational and research purposes only. It is not personalized investment advice, and nothing here should be interpreted as a recommendation to buy or sell any security. Do your own due diligence and consult a licensed financial advisor before making investment decisions.</div>
+
+</div>
+</body>
+</html>
