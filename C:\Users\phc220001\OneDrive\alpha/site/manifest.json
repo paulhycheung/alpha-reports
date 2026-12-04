@@ -1,6 +1,11 @@
 [
   {
     "date": "2026-12-04",
+    "session": "close",
+    "filename": "alpha_report_2026-12-04_close.html"
+  },
+  {
+    "date": "2026-12-04",
     "session": "afternoon",
     "filename": "alpha_report_2026-12-04_afternoon.html"
   },
