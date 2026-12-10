@@ -248,30 +248,5 @@
     "date": "2026-11-26",
     "session": "premarket",
     "filename": "alpha_report_2026-11-26_premarket.html"
-  },
-  {
-    "date": "2026-11-25",
-    "session": "close",
-    "filename": "alpha_report_2026-11-25_close.html"
-  },
-  {
-    "date": "2026-11-25",
-    "session": "afternoon",
-    "filename": "alpha_report_2026-11-25_afternoon.html"
-  },
-  {
-    "date": "2026-11-25",
-    "session": "midday",
-    "filename": "alpha_report_2026-11-25_midday.html"
-  },
-  {
-    "date": "2026-11-25",
-    "session": "open",
-    "filename": "alpha_report_2026-11-25_open.html"
-  },
-  {
-    "date": "2026-11-25",
-    "session": "premarket",
-    "filename": "alpha_report_2026-11-25_premarket.html"
   }
 ]
